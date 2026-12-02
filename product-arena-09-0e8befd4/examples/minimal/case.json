@@ -1,0 +1,14 @@
+{
+    "case_id":  "example-synthetic-claimnet",
+    "output_contract":  {
+                            "nanopubs":  "纳米出版物",
+                            "claims":  "断言",
+                            "quality":  "质量检查",
+                            "speaker_notes":  "讲稿",
+                            "status":  "状态",
+                            "slides":  "幻灯片",
+                            "evidence":  "证据",
+                            "uncertainty":  "不确定"
+                        },
+    "task":  "SYNTHETIC EXAMPLE (not an official case). Split claims, bind evidence, export TriG."
+}

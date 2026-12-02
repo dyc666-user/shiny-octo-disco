@@ -1,0 +1,21 @@
+{
+  "summary": {
+    "claims": 3,
+    "with_frame": 3,
+    "with_value": 3,
+    "with_condition": 0,
+    "evidence_bound": 3,
+    "evidence_verified": 3,
+    "direct_support": 3,
+    "partial_support": 0,
+    "resolved_subjects": 0,
+    "issues": 0,
+    "errors": 0,
+    "by_relation": {
+      "ACHIEVES": 1,
+      "REDUCES": 2
+    },
+    "by_issue": {}
+  },
+  "issues": []
+}

@@ -1,0 +1,115 @@
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://w3id.org/paper-nanopub/> .
+
+<https://w3id.org/paper-nanopub/a909a8630389/NP0001#Head> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0001> a np:Nanopublication ;
+    np:hasAssertion <https://w3id.org/paper-nanopub/a909a8630389/NP0001#assertion> ;
+    np:hasProvenance <https://w3id.org/paper-nanopub/a909a8630389/NP0001#provenance> ;
+    np:hasPublicationInfo <https://w3id.org/paper-nanopub/a909a8630389/NP0001#pubinfo> .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0001#assertion> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0001#assertion> a sio:SIO_000994 ;
+    ex:claimText "On the synthetic set, ClaimNet achieves 92% claim coverage and 100% evidence precision." ;
+    ex:subject "ClaimNet" ;
+    ex:relation ex:ACHIEVES ;
+    ex:object "92% claim coverage and 100% evidence precision" ;
+    ex:value "92 %" ;
+    ex:unit "%" ;
+    ex:polarity "positive" .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0001#provenance> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0001#assertion> prov:wasDerivedFrom "paper.pdf" ;
+    prov:wasGeneratedBy ex:paper-nanopub ;
+    ex:evidenceQuote "On the synthetic set, ClaimNet achieves 92% claim coverage and 100% evidence precision." ;
+    ex:page "1"^^xsd:integer ;
+    ex:paragraph "S4-P1" ;
+    ex:support "direct" ;
+    ex:supportConfidence "0.95"^^xsd:decimal ;
+    ex:supportReasons "quote matches page text verbatim; numbers_in_window=yes; relation_cue=match; subject_cue=match" ;
+    ex:relationMatch "true"^^xsd:boolean ;
+    ex:verified "true"^^xsd:boolean .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0001#pubinfo> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0001> pav:createdOn "2026-11-29"^^xsd:date ;
+    pav:createdBy ex:paper-nanopub ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    ex:paperTitle "ClaimNet: A Synthetic Paper for Claim-Level Nanopublications" ;
+    ex:sourceSha256 "1ba6292b16e8bea6dbb741a56b070153ffa0708e39ecdfc36c5fedbc70be2a12" .
+}
+
+<https://w3id.org/paper-nanopub/a909a8630389/NP0002#Head> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0002> a np:Nanopublication ;
+    np:hasAssertion <https://w3id.org/paper-nanopub/a909a8630389/NP0002#assertion> ;
+    np:hasProvenance <https://w3id.org/paper-nanopub/a909a8630389/NP0002#provenance> ;
+    np:hasPublicationInfo <https://w3id.org/paper-nanopub/a909a8630389/NP0002#pubinfo> .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0002#assertion> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0002#assertion> a sio:SIO_000994 ;
+    ex:claimText "ClaimNet reduces manual checking time by 40% on the synthetic set, so claim-level splitting can be verified mechanically." ;
+    ex:subject "ClaimNet" ;
+    ex:relation ex:REDUCES ;
+    ex:object "manual checking time" ;
+    ex:value "40 %" ;
+    ex:unit "%" ;
+    ex:polarity "positive" .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0002#provenance> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0002#assertion> prov:wasDerivedFrom "paper.pdf" ;
+    prov:wasGeneratedBy ex:paper-nanopub ;
+    ex:evidenceQuote "ClaimNet reduces manual checking time by 40% on the synthetic set, so claim-level splitting can be verified mechanically." ;
+    ex:page "2"^^xsd:integer ;
+    ex:paragraph "S6-P1" ;
+    ex:support "direct" ;
+    ex:supportConfidence "0.95"^^xsd:decimal ;
+    ex:supportReasons "quote matches page text verbatim; numbers_in_window=yes; relation_cue=match; subject_cue=match" ;
+    ex:relationMatch "true"^^xsd:boolean ;
+    ex:verified "true"^^xsd:boolean .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0002#pubinfo> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0002> pav:createdOn "2026-11-29"^^xsd:date ;
+    pav:createdBy ex:paper-nanopub ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    ex:paperTitle "ClaimNet: A Synthetic Paper for Claim-Level Nanopublications" ;
+    ex:sourceSha256 "1ba6292b16e8bea6dbb741a56b070153ffa0708e39ecdfc36c5fedbc70be2a12" .
+}
+
+<https://w3id.org/paper-nanopub/a909a8630389/NP0003#Head> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0003> a np:Nanopublication ;
+    np:hasAssertion <https://w3id.org/paper-nanopub/a909a8630389/NP0003#assertion> ;
+    np:hasProvenance <https://w3id.org/paper-nanopub/a909a8630389/NP0003#provenance> ;
+    np:hasPublicationInfo <https://w3id.org/paper-nanopub/a909a8630389/NP0003#pubinfo> .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0003#assertion> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0003#assertion> a sio:SIO_000994 ;
+    ex:claimText "A flat summary baseline merges 3.1 claims per paragraph into one sentence, reducing anchor coverage to 74%." ;
+    ex:subject "baseline merges claims per paragraph into one sentence" ;
+    ex:relation ex:REDUCES ;
+    ex:object "anchor coverage to" ;
+    ex:value "74 %" ;
+    ex:unit "%" ;
+    ex:polarity "positive" .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0003#provenance> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0003#assertion> prov:wasDerivedFrom "paper.pdf" ;
+    prov:wasGeneratedBy ex:paper-nanopub ;
+    ex:evidenceQuote "A flat summary baseline merges 3.1 claims per paragraph into one sentence, reducing anchor coverage to 74%." ;
+    ex:page "1"^^xsd:integer ;
+    ex:paragraph "S2-P1" ;
+    ex:support "direct" ;
+    ex:supportConfidence "0.95"^^xsd:decimal ;
+    ex:supportReasons "quote matches page text verbatim; numbers_in_window=yes; relation_cue=match; subject_cue=match" ;
+    ex:relationMatch "true"^^xsd:boolean ;
+    ex:verified "true"^^xsd:boolean .
+}
+<https://w3id.org/paper-nanopub/a909a8630389/NP0003#pubinfo> {
+  <https://w3id.org/paper-nanopub/a909a8630389/NP0003> pav:createdOn "2026-11-29"^^xsd:date ;
+    pav:createdBy ex:paper-nanopub ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    ex:paperTitle "ClaimNet: A Synthetic Paper for Claim-Level Nanopublications" ;
+    ex:sourceSha256 "1ba6292b16e8bea6dbb741a56b070153ffa0708e39ecdfc36c5fedbc70be2a12" .
+}

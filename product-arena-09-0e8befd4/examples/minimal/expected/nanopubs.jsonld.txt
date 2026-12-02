@@ -1,0 +1,225 @@
+{
+  "@context": {
+    "np": "http://www.nanopub.org/nschema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "pav": "http://purl.org/pav/",
+    "dct": "http://purl.org/dc/terms/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ex": "https://w3id.org/paper-nanopub/",
+    "hasAssertion": {
+      "@id": "np:hasAssertion",
+      "@type": "@id"
+    },
+    "hasProvenance": {
+      "@id": "np:hasProvenance",
+      "@type": "@id"
+    },
+    "hasPublicationInfo": {
+      "@id": "np:hasPublicationInfo",
+      "@type": "@id"
+    },
+    "claimText": "ex:claimText",
+    "subject": "ex:subject",
+    "object": "ex:object",
+    "relation": {
+      "@id": "ex:relation",
+      "@type": "@id"
+    },
+    "value": "ex:value",
+    "unit": "ex:unit",
+    "condition": "ex:condition",
+    "polarity": "ex:polarity",
+    "evidenceQuote": "ex:evidenceQuote",
+    "page": {
+      "@id": "ex:page",
+      "@type": "xsd:integer"
+    },
+    "paragraph": "ex:paragraph",
+    "support": "ex:support",
+    "supportConfidence": "ex:supportConfidence",
+    "supportReasons": "ex:supportReasons",
+    "relationMatch": {
+      "@id": "ex:relationMatch",
+      "@type": "xsd:boolean"
+    },
+    "subjectHit": {
+      "@id": "ex:subjectHit",
+      "@type": "xsd:boolean"
+    },
+    "polarityMatch": {
+      "@id": "ex:polarityMatch",
+      "@type": "xsd:boolean"
+    },
+    "subjectResolved": {
+      "@id": "ex:subjectResolved",
+      "@type": "xsd:boolean"
+    },
+    "frameConfidence": "ex:frameConfidence",
+    "verified": {
+      "@id": "ex:verified",
+      "@type": "xsd:boolean"
+    },
+    "sourceFile": "ex:sourceFile",
+    "sourceSha256": "ex:sourceSha256",
+    "paperTitle": "ex:paperTitle",
+    "paperYear": "ex:paperYear",
+    "paperDoi": "ex:paperDoi",
+    "created": {
+      "@id": "pav:createdOn",
+      "@type": "xsd:date"
+    },
+    "license": {
+      "@id": "dct:license",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0001",
+      "@type": "np:Nanopublication",
+      "hasAssertion": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0001#assertion",
+        "@type": "sio:SIO_000994",
+        "claimText": "On the synthetic set, ClaimNet achieves 92% claim coverage and 100% evidence precision.",
+        "subject": "ClaimNet",
+        "relation": {
+          "@id": "ex:ACHIEVES"
+        },
+        "object": "92% claim coverage and 100% evidence precision",
+        "value": "92 %",
+        "unit": "%",
+        "condition": "",
+        "polarity": "positive",
+        "subject_resolved": false,
+        "frame_confidence": 0.95
+      },
+      "hasProvenance": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0001#provenance",
+        "evidenceQuote": "On the synthetic set, ClaimNet achieves 92% claim coverage and 100% evidence precision.",
+        "page": 1,
+        "paragraph": "S4-P1",
+        "section": "S4",
+        "support": "direct",
+        "support_confidence": 0.95,
+        "support_reasons": [
+          "quote matches page text verbatim",
+          "numbers_in_window=yes",
+          "relation_cue=match",
+          "subject_cue=match"
+        ],
+        "relation_match": true,
+        "subject_hit": true,
+        "polarity_match": true,
+        "verified": true,
+        "sourceFile": "paper.pdf",
+        "sourceSha256": "1ba6292b16e8bea6dbb741a56b070153ffa0708e39ecdfc36c5fedbc70be2a12"
+      },
+      "hasPublicationInfo": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0001#pubinfo",
+        "created": "2026-11-29",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "paperTitle": "ClaimNet: A Synthetic Paper for Claim-Level Nanopublications",
+        "paperYear": "",
+        "paperDoi": ""
+      }
+    },
+    {
+      "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0002",
+      "@type": "np:Nanopublication",
+      "hasAssertion": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0002#assertion",
+        "@type": "sio:SIO_000994",
+        "claimText": "ClaimNet reduces manual checking time by 40% on the synthetic set, so claim-level splitting can be verified mechanically.",
+        "subject": "ClaimNet",
+        "relation": {
+          "@id": "ex:REDUCES"
+        },
+        "object": "manual checking time",
+        "value": "40 %",
+        "unit": "%",
+        "condition": "",
+        "polarity": "positive",
+        "subject_resolved": false,
+        "frame_confidence": 0.95
+      },
+      "hasProvenance": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0002#provenance",
+        "evidenceQuote": "ClaimNet reduces manual checking time by 40% on the synthetic set, so claim-level splitting can be verified mechanically.",
+        "page": 2,
+        "paragraph": "S6-P1",
+        "section": "S6",
+        "support": "direct",
+        "support_confidence": 0.95,
+        "support_reasons": [
+          "quote matches page text verbatim",
+          "numbers_in_window=yes",
+          "relation_cue=match",
+          "subject_cue=match"
+        ],
+        "relation_match": true,
+        "subject_hit": true,
+        "polarity_match": true,
+        "verified": true,
+        "sourceFile": "paper.pdf",
+        "sourceSha256": "1ba6292b16e8bea6dbb741a56b070153ffa0708e39ecdfc36c5fedbc70be2a12"
+      },
+      "hasPublicationInfo": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0002#pubinfo",
+        "created": "2026-11-29",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "paperTitle": "ClaimNet: A Synthetic Paper for Claim-Level Nanopublications",
+        "paperYear": "",
+        "paperDoi": ""
+      }
+    },
+    {
+      "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0003",
+      "@type": "np:Nanopublication",
+      "hasAssertion": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0003#assertion",
+        "@type": "sio:SIO_000994",
+        "claimText": "A flat summary baseline merges 3.1 claims per paragraph into one sentence, reducing anchor coverage to 74%.",
+        "subject": "baseline merges claims per paragraph into one sentence",
+        "relation": {
+          "@id": "ex:REDUCES"
+        },
+        "object": "anchor coverage to",
+        "value": "74 %",
+        "unit": "%",
+        "condition": "",
+        "polarity": "positive",
+        "subject_resolved": false,
+        "frame_confidence": 0.95
+      },
+      "hasProvenance": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0003#provenance",
+        "evidenceQuote": "A flat summary baseline merges 3.1 claims per paragraph into one sentence, reducing anchor coverage to 74%.",
+        "page": 1,
+        "paragraph": "S2-P1",
+        "section": "S2",
+        "support": "direct",
+        "support_confidence": 0.95,
+        "support_reasons": [
+          "quote matches page text verbatim",
+          "numbers_in_window=yes",
+          "relation_cue=match",
+          "subject_cue=match"
+        ],
+        "relation_match": true,
+        "subject_hit": true,
+        "polarity_match": true,
+        "verified": true,
+        "sourceFile": "paper.pdf",
+        "sourceSha256": "1ba6292b16e8bea6dbb741a56b070153ffa0708e39ecdfc36c5fedbc70be2a12"
+      },
+      "hasPublicationInfo": {
+        "@id": "https://w3id.org/paper-nanopub/a909a8630389/NP0003#pubinfo",
+        "created": "2026-11-29",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "paperTitle": "ClaimNet: A Synthetic Paper for Claim-Level Nanopublications",
+        "paperYear": "",
+        "paperDoi": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "C1",
+    "text": "On the synthetic set, ClaimNet achieves 92% claim coverage and 100% evidence precision.",
+    "page": 1,
+    "section": "S4",
+    "section_title": "Results",
+    "para": "S4-P1",
+    "paragraph": "On the synthetic set, ClaimNet achieves 92% claim coverage and 100% evidence precision. Table 1: Synthetic claim coverage. Numbers are invented for the example. Method",
+    "subject": "ClaimNet",
+    "relation": "ACHIEVES",
+    "object": "92% claim coverage and 100% evidence precision",
+    "value": {
+      "raw": "92 %",
+      "number": "92",
+      "unit": "%"
+    },
+    "condition": "",
+    "polarity": "positive",
+    "comparison": "",
+    "frame_confidence": 0.95,
+    "subject_resolved": false,
+    "split_from": "",
+    "evidence": {
+      "quote": "On the synthetic set, ClaimNet achieves 92% claim coverage and 100% evidence precision.",
+      "page": 1,
+      "para": "S4-P1",
+      "section": "S4",
+      "verified": true,
+      "verify_mode": "exact",
+      "support": "direct",
+      "support_confidence": 0.95,
+      "support_reasons": [
+        "quote matches page text verbatim",
+        "numbers_in_window=yes",
+        "relation_cue=match",
+        "subject_cue=match"
+      ],
+      "overlap": 1.15,
+      "contains_all_numbers": true,
+      "relation_match": true,
+      "subject_hit": true,
+      "polarity_match": true
+    }
+  },
+  {
+    "id": "C2",
+    "text": "ClaimNet reduces manual checking time by 40% on the synthetic set, so claim-level splitting can be verified mechanically.",
+    "page": 2,
+    "section": "S6",
+    "section_title": "Conclusion",
+    "para": "S6-P1",
+    "paragraph": "ClaimNet reduces manual checking time by 40% on the synthetic set, so claim-level splitting can be verified mechanically.",
+    "subject": "ClaimNet",
+    "relation": "REDUCES",
+    "object": "manual checking time",
+    "value": {
+      "raw": "40 %",
+      "number": "40",
+      "unit": "%"
+    },
+    "condition": "",
+    "polarity": "positive",
+    "comparison": "",
+    "frame_confidence": 0.95,
+    "subject_resolved": false,
+    "split_from": "",
+    "evidence": {
+      "quote": "ClaimNet reduces manual checking time by 40% on the synthetic set, so claim-level splitting can be verified mechanically.",
+      "page": 2,
+      "para": "S6-P1",
+      "section": "S6",
+      "verified": true,
+      "verify_mode": "exact",
+      "support": "direct",
+      "support_confidence": 0.95,
+      "support_reasons": [
+        "quote matches page text verbatim",
+        "numbers_in_window=yes",
+        "relation_cue=match",
+        "subject_cue=match"
+      ],
+      "overlap": 1.15,
+      "contains_all_numbers": true,
+      "relation_match": true,
+      "subject_hit": true,
+      "polarity_match": true
+    }
+  },
+  {
+    "id": "C3",
+    "text": "A flat summary baseline merges 3.1 claims per paragraph into one sentence, reducing anchor coverage to 74%.",
+    "page": 1,
+    "section": "S2",
+    "section_title": "Introduction",
+    "para": "S2-P1",
+    "paragraph": "A flat summary baseline merges 3.1 claims per paragraph into one sentence, reducing anchor coverage to 74%. This document is synthetic and exists only to show the interface.",
+    "subject": "baseline merges claims per paragraph into one sentence",
+    "relation": "REDUCES",
+    "object": "anchor coverage to",
+    "value": {
+      "raw": "74 %",
+      "number": "74",
+      "unit": "%"
+    },
+    "condition": "",
+    "polarity": "positive",
+    "comparison": "",
+    "frame_confidence": 0.95,
+    "subject_resolved": false,
+    "split_from": "",
+    "evidence": {
+      "quote": "A flat summary baseline merges 3.1 claims per paragraph into one sentence, reducing anchor coverage to 74%.",
+      "page": 1,
+      "para": "S2-P1",
+      "section": "S2",
+      "verified": true,
+      "verify_mode": "exact",
+      "support": "direct",
+      "support_confidence": 0.95,
+      "support_reasons": [
+        "quote matches page text verbatim",
+        "numbers_in_window=yes",
+        "relation_cue=match",
+        "subject_cue=match"
+      ],
+      "overlap": 1.15,
+      "contains_all_numbers": true,
+      "relation_match": true,
+      "subject_hit": true,
+      "polarity_match": true
+    }
+  }
+]
