@@ -1,0 +1,15 @@
+# Runtime
+Python 3.10+ (standard library: subprocess, re, zlib, json, shutil, os).
+No Python package is required for the core compile/parse/report path.
+
+# TeX engine (choose one)
+# Recommended: TeX Live or TinyTeX with latexmk
+#   latexmk, pdflatex, xelatex, lualatex on PATH
+# Standalone: Tectonic 0.17+
+#   set TECTONIC_BIN to the executable if it is not on PATH
+#   set TECTONIC_CACHE_DIR to a writable cache; the first run downloads the bundle
+# Chinese: ctex + Fandol fonts (Tectonic bundle includes them; TeX Live needs collection-langchinese)
+
+# Optional
+# pypdf>=3.0       PDF page count fallback when pdfinfo is unavailable
+# poppler (pdftoppm, pdftotext)  preview rendering and PDF manuscript extraction

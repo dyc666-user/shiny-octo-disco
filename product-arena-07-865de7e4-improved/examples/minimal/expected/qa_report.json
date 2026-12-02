@@ -1,0 +1,88 @@
+{
+  "status": "success",
+  "checks": [
+    {
+      "name": "documentclass",
+      "ok": true,
+      "detail": "main file declares a class"
+    },
+    {
+      "name": "document_env",
+      "ok": true,
+      "detail": "document environment is complete"
+    },
+    {
+      "name": "class_file",
+      "ok": true,
+      "detail": "class article not found in project; may be provided by the TeX distribution"
+    },
+    {
+      "name": "title",
+      "ok": true,
+      "detail": "\\title present"
+    },
+    {
+      "name": "author",
+      "ok": true,
+      "detail": "\\author present"
+    },
+    {
+      "name": "maketitle",
+      "ok": true,
+      "detail": "\\maketitle present when title/author are set"
+    },
+    {
+      "name": "task_table",
+      "ok": true,
+      "detail": "task mentions table"
+    },
+    {
+      "name": "task_equation",
+      "ok": true,
+      "detail": "task mentions equation"
+    },
+    {
+      "name": "task_citation",
+      "ok": true,
+      "detail": "task mentions citation"
+    },
+    {
+      "name": "references",
+      "ok": true,
+      "detail": "all referenced labels exist"
+    },
+    {
+      "name": "citations",
+      "ok": true,
+      "detail": "all cited keys exist"
+    },
+    {
+      "name": "figures",
+      "ok": true,
+      "detail": "all graphics resolve"
+    },
+    {
+      "name": "pdf",
+      "ok": true,
+      "detail": "1 page(s)"
+    },
+    {
+      "name": "diagnostics",
+      "ok": true,
+      "detail": "0 error(s), 0 warning(s)"
+    }
+  ],
+  "score": {
+    "total": 100,
+    "actual": 40,
+    "use_gain": 25,
+    "innovation": 15,
+    "reliability": 10,
+    "ecosystem": 8
+  },
+  "failed": [],
+  "missing_refs": [],
+  "missing_cites": [],
+  "missing_figures": [],
+  "manual_checks": []
+}

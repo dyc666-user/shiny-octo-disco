@@ -1,0 +1,22 @@
+[
+  {
+    "file": "main.tex",
+    "line": 3,
+    "action": "insert_package",
+    "package": "amsmath",
+    "reason": "undefined_command at main.tex:8 (\\eqref): Undefined control sequence.",
+    "before": "",
+    "after": "\\usepackage{amsmath}",
+    "safe": true
+  },
+  {
+    "file": "main.tex",
+    "line": 4,
+    "action": "insert_package",
+    "package": "booktabs",
+    "reason": "undefined_command at main.tex:16 (\\toprule): Undefined control sequence.",
+    "before": "",
+    "after": "\\usepackage{booktabs}",
+    "safe": true
+  }
+]

@@ -1,0 +1,8 @@
+@article{smith2020,
+  author = {Smith, Jane},
+  title = {Catalyst Adsorption Revisited},
+  journal = {Journal of Catalysis},
+  year = {2020},
+  volume = {1},
+  pages = {1--10}
+}

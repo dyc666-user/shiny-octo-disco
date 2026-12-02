@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "undefined_citation",
+    "severity": "warning",
+    "message": "LaTeX Warning: Citation `smith2020' on page 1 undefined on input line 8.",
+    "file": "main.tex",
+    "line": 0,
+    "command": "smith2020",
+    "package": "",
+    "suggestion": "add the key to the .bib or run bibtex/biber",
+    "raw": "LaTeX Warning: Citation `smith2020' on page 1 undefined on input line 8."
+  },
+  {
+    "kind": "undefined_reference",
+    "severity": "warning",
+    "message": "LaTeX Warning: Reference `tab:r' on page 1 undefined on input line 8.",
+    "file": "main.tex",
+    "line": 0,
+    "command": "tab:r",
+    "package": "",
+    "suggestion": "add the label or rerun LaTeX",
+    "raw": "LaTeX Warning: Reference `tab:r' on page 1 undefined on input line 8."
+  },
+  {
+    "kind": "undefined_command",
+    "severity": "error",
+    "message": "Undefined control sequence.",
+    "file": "main.tex",
+    "line": 8,
+    "command": "\\eqref",
+    "package": "amsmath",
+    "suggestion": "add the package providing the command",
+    "raw": "! Undefined control sequence.\nl.8 ...mith2020}. Table~\\ref{tab:r} and Eq.~\\eqref\n                                                  {eq:loss} summarize the se...\nNo pages of output."
+  }
+]

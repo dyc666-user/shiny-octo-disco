@@ -1,0 +1,1 @@
+{"requirements":[{"id":"R1","requirement":"Compile the synthetic article with a booktabs table, numbered align equation and resolved citation","status":"met","evidence":"main.pdf; qa_report.json:task_table,task_equation,citations; build/main.log","sources":["task.md","main.tex","refs.bib"]}]}

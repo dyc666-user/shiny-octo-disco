@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\usepackage{graphicx}
+\usepackage{amsmath}  % added by paper-latex: undefined_command at main.tex:8 (\eqref): Undefined control sequence.
+\usepackage{booktabs}  % added by paper-latex: undefined_command at main.tex:16 (\toprule): Undefined control sequence.
+\title{Reproducible Adsorption Benchmark}
+\author{Example Author}
+\begin{document}
+\maketitle
+\section{Introduction}
+We compare graph models for adsorption energy \cite{smith2020}. Table~\ref{tab:r} and Eq.~\eqref{eq:loss} summarize the setup.
+\section{Method}
+\begin{align}
+L &= \sum_i (y_i-\hat y_i)^2 \label{eq:loss}
+\end{align}
+\begin{table}[htbp]\centering
+\begin{tabular}{lcc}
+\toprule
+Model & MAE & R2\\
+\midrule
+ChemGNN & 0.301 & 0.874\\
+GCN & 0.355 & 0.842\\
+\bottomrule
+\end{tabular}
+\caption{Test results.}\label{tab:r}
+\end{table}
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

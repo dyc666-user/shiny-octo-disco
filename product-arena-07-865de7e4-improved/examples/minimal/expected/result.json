@@ -1,0 +1,224 @@
+{
+  "case_id": "example-latex",
+  "status": "success",
+  "language": "en",
+  "main_tex": "main.tex",
+  "tex_source": "project/main.tex",
+  "pdf_path": "main.pdf",
+  "pdf_pages": 1,
+  "previews": [],
+  "engine": "tectonic",
+  "compile_attempts": [
+    {
+      "attempt": 1,
+      "engine": "tectonic",
+      "returncode": 1,
+      "seconds": 3.4,
+      "ok": false,
+      "log": "build/attempt-1.log"
+    },
+    {
+      "attempt": 2,
+      "engine": "tectonic",
+      "returncode": 1,
+      "seconds": 2.9,
+      "ok": false,
+      "log": "build/attempt-2.log"
+    },
+    {
+      "attempt": 3,
+      "engine": "tectonic",
+      "returncode": 0,
+      "seconds": 3.7,
+      "ok": true,
+      "log": "build/attempt-3.log"
+    }
+  ],
+  "diagnostics": [],
+  "initial_diagnostics": [
+    {
+      "kind": "undefined_citation",
+      "severity": "warning",
+      "message": "LaTeX Warning: Citation `smith2020' on page 1 undefined on input line 8.",
+      "file": "main.tex",
+      "line": 0,
+      "command": "smith2020",
+      "package": "",
+      "suggestion": "add the key to the .bib or run bibtex/biber",
+      "raw": "LaTeX Warning: Citation `smith2020' on page 1 undefined on input line 8."
+    },
+    {
+      "kind": "undefined_reference",
+      "severity": "warning",
+      "message": "LaTeX Warning: Reference `tab:r' on page 1 undefined on input line 8.",
+      "file": "main.tex",
+      "line": 0,
+      "command": "tab:r",
+      "package": "",
+      "suggestion": "add the label or rerun LaTeX",
+      "raw": "LaTeX Warning: Reference `tab:r' on page 1 undefined on input line 8."
+    },
+    {
+      "kind": "undefined_command",
+      "severity": "error",
+      "message": "Undefined control sequence.",
+      "file": "main.tex",
+      "line": 8,
+      "command": "\\eqref",
+      "package": "amsmath",
+      "suggestion": "add the package providing the command",
+      "raw": "! Undefined control sequence.\nl.8 ...mith2020}. Table~\\ref{tab:r} and Eq.~\\eqref\n                                                  {eq:loss} summarize the se...\nNo pages of output."
+    }
+  ],
+  "changes": [
+    {
+      "file": "main.tex",
+      "line": 3,
+      "action": "insert_package",
+      "package": "amsmath",
+      "reason": "undefined_command at main.tex:8 (\\eqref): Undefined control sequence.",
+      "before": "",
+      "after": "\\usepackage{amsmath}",
+      "safe": true
+    },
+    {
+      "file": "main.tex",
+      "line": 4,
+      "action": "insert_package",
+      "package": "booktabs",
+      "reason": "undefined_command at main.tex:16 (\\toprule): Undefined control sequence.",
+      "before": "",
+      "after": "\\usepackage{booktabs}",
+      "safe": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "documentclass",
+      "ok": true,
+      "detail": "main file declares a class"
+    },
+    {
+      "name": "document_env",
+      "ok": true,
+      "detail": "document environment is complete"
+    },
+    {
+      "name": "class_file",
+      "ok": true,
+      "detail": "class article not found in project; may be provided by the TeX distribution"
+    },
+    {
+      "name": "title",
+      "ok": true,
+      "detail": "\\title present"
+    },
+    {
+      "name": "author",
+      "ok": true,
+      "detail": "\\author present"
+    },
+    {
+      "name": "maketitle",
+      "ok": true,
+      "detail": "\\maketitle present when title/author are set"
+    },
+    {
+      "name": "task_table",
+      "ok": true,
+      "detail": "task mentions table"
+    },
+    {
+      "name": "task_equation",
+      "ok": true,
+      "detail": "task mentions equation"
+    },
+    {
+      "name": "task_citation",
+      "ok": true,
+      "detail": "task mentions citation"
+    },
+    {
+      "name": "references",
+      "ok": true,
+      "detail": "all referenced labels exist"
+    },
+    {
+      "name": "citations",
+      "ok": true,
+      "detail": "all cited keys exist"
+    },
+    {
+      "name": "figures",
+      "ok": true,
+      "detail": "all graphics resolve"
+    },
+    {
+      "name": "pdf",
+      "ok": true,
+      "detail": "1 page(s)"
+    },
+    {
+      "name": "diagnostics",
+      "ok": true,
+      "detail": "0 error(s), 0 warning(s)"
+    }
+  ],
+  "evidence": {
+    "diagnostics": "diagnostics.json",
+    "changes": "changes.json",
+    "build_logs": "build/",
+    "pdf": "main.pdf",
+    "previews": "preview/"
+  },
+  "questions": [],
+  "manual_checks": [],
+  "status_reasons": [],
+  "warnings": [],
+  "uncertainty": [
+    "Skill does not compare against a no-Skill baseline; gain is not measured here.",
+    "Safe fixes are limited to adding packages proven missing by the log; math/table/layout errors are reported, not rewritten.",
+    "Template conformance is checked from source structure and local class files; distribution-provided classes are assumed available."
+  ],
+  "sources": [
+    "case.json",
+    "main.tex",
+    "refs.bib",
+    "task.md"
+  ],
+  "formats": {
+    "tex": "project/main.tex",
+    "tex_copy": "main_fixed.tex",
+    "pdf": "main.pdf",
+    "log": "build/main.log",
+    "diagnostics": "diagnostics.json",
+    "changes": "changes.json",
+    "qa": "qa_report.json",
+    "preview": "preview/"
+  },
+  "change_log": [
+    {
+      "step": "discover",
+      "detail": "1 tex file(s), main=main.tex"
+    },
+    {
+      "step": "compile",
+      "detail": "3 attempt(s), engine=tectonic=<resolved-path-redacted>"
+    },
+    {
+      "step": "fix",
+      "detail": "2 safe patch(es)"
+    },
+    {
+      "step": "verify",
+      "detail": "status=success"
+    }
+  ],
+  "contract_map": {
+    "tex_source": "tex_source",
+    "pdf_path": "pdf_path",
+    "diagnostics": "diagnostics",
+    "changes": "changes",
+    "status": "status"
+  }
+}
