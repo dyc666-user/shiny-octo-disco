@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "citation",
+    "token": "[12]",
+    "count": 1,
+    "sentence": "S2",
+    "section": "Abstract",
+    "source": "manuscript.md",
+    "change_id": "C1",
+    "status": "preserved"
+  },
+  {
+    "kind": "number",
+    "token": "1,000",
+    "count": 1,
+    "sentence": "S4",
+    "section": "Abstract",
+    "source": "manuscript.md",
+    "change_id": "C3",
+    "status": "preserved"
+  },
+  {
+    "kind": "number",
+    "token": "20",
+    "count": 1,
+    "sentence": "S4",
+    "section": "Abstract",
+    "source": "manuscript.md",
+    "change_id": "C3",
+    "status": "preserved"
+  },
+  {
+    "kind": "number",
+    "token": "0.001",
+    "count": 1,
+    "sentence": "S4",
+    "section": "Abstract",
+    "source": "manuscript.md",
+    "change_id": "C3",
+    "status": "preserved"
+  },
+  {
+    "kind": "number",
+    "token": "92.5",
+    "count": 1,
+    "sentence": "S5",
+    "section": "Abstract",
+    "source": "manuscript.md",
+    "change_id": "C4",
+    "status": "preserved"
+  },
+  {
+    "kind": "reference",
+    "token": "fig:2",
+    "count": 1,
+    "sentence": "S5",
+    "section": "Abstract",
+    "source": "manuscript.md",
+    "change_id": "C4",
+    "status": "preserved"
+  },
+  {
+    "kind": "number",
+    "token": "5",
+    "count": 1,
+    "sentence": "S11",
+    "section": "Methods",
+    "source": "manuscript.md",
+    "change_id": "C9",
+    "status": "preserved"
+  },
+  {
+    "kind": "number",
+    "token": "15",
+    "count": 1,
+    "sentence": "S12",
+    "section": "Methods",
+    "source": "manuscript.md",
+    "change_id": "C10",
+    "status": "preserved"
+  },
+  {
+    "kind": "citation",
+    "token": "[12,13]",
+    "count": 1,
+    "sentence": "S12",
+    "section": "Methods",
+    "source": "manuscript.md",
+    "change_id": "C10",
+    "status": "preserved"
+  }
+]

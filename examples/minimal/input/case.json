@@ -1,0 +1,12 @@
+{
+ "case_id": "example-academic-polish",
+ "task": "EXAMPLE (synthetic): polish the manuscript, keep numbers/citations/hedging, and return a sentence-level change log. Not a benchmark result.",
+ "output_contract": {
+  "polished_text": "润色全文",
+  "changes": "修改清单",
+  "glossary": "术语表",
+  "qa": "校验",
+  "uncertainty": "不确定",
+  "status": "状态"
+ }
+}

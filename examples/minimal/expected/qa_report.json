@@ -1,0 +1,12 @@
+{
+  "numbers_preserved": true,
+  "citations_preserved": true,
+  "references_preserved": true,
+  "hedges_preserved": true,
+  "quantifiers_preserved": true,
+  "intensities_preserved": true,
+  "negation_preserved": true,
+  "global_violations": [],
+  "reverted_sentences": [],
+  "stability_second_pass_edits": 0
+}

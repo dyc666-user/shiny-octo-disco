@@ -1,0 +1,11 @@
+id,section,status,original,revised,types,rules,reason
+C1,Abstract,applied,The results shows that the proposed method significantly improve the accuracy on the benchmark [12].,The results show that the proposed method significantly improves the accuracy on the benchmark [12].,grammar,"E11,E32",subject-verb agreement
+C2,Abstract,applied,We utilize a large number of samples in order to evaluate the model.,We use many samples to evaluate the model.,"register,wordiness","E21,E23,E25",concise phrasing; plain academic verb 'use'
+C3,Abstract,applied,"The model was trained on 1,000 images for 20 epoch at a learning rate of 0.001.","The model was trained on 1,000 images for 20 epochs at a learning rate of 0.001.",grammar,E33,countable noun after a number > 1
+C4,Abstract,applied,Accuracy was 92.5 % on the test set (Fig. 2).,Accuracy was 92.5% on the test set (Fig. 2).,typography,E08,no space between number and percent sign
+C5,Abstract,applied,These findings suggests that the approach is very effective.,These findings suggest that the approach is very effective.,grammar,E11,subject-verb agreement
+C6,Abstract,applied,A hour was needed for training.,An hour was needed for training.,grammar,E34,use 'an' before a silent h
+C7,Abstract,applied,We use multi head attention in the encoder.,We use multi-head attention in the encoder.,terminology,T01,glossary: keep one canonical form
+C8,Methods,applied,We use multi head attention and a CNN encoder.,We use multi-head attention and a CNN encoder.,terminology,T01,glossary: keep one canonical form
+C9,Methods,applied,The CNN model was trained with 5mL batches.,The CNN model was trained with 5 mL batches.,typography,E09,space between number and unit
+C10,Methods,applied,"Our results indicates that the method may reduce the error rate by 15% [12, 13].","Our results indicate that the method may reduce the error rate by 15% [12, 13].",grammar,E11,subject-verb agreement

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "S1",
+    "section": "Abstract",
+    "status": "unchanged",
+    "change_id": null,
+    "original": "# Abstract",
+    "revised": "# Abstract",
+    "candidate": null,
+    "edit_types": [],
+    "rule_ids": [],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S2",
+    "section": "Abstract",
+    "status": "applied",
+    "change_id": "C1",
+    "original": "The results shows that the proposed method significantly improve the accuracy on the benchmark [12].",
+    "revised": "The results show that the proposed method significantly improves the accuracy on the benchmark [12].",
+    "candidate": null,
+    "edit_types": [
+      "grammar"
+    ],
+    "rule_ids": [
+      "E11",
+      "E32"
+    ],
+    "violations": [],
+    "flags": [
+      "F05"
+    ]
+  },
+  {
+    "id": "S3",
+    "section": "Abstract",
+    "status": "applied",
+    "change_id": "C2",
+    "original": "We utilize a large number of samples in order to evaluate the model.",
+    "revised": "We use many samples to evaluate the model.",
+    "candidate": null,
+    "edit_types": [
+      "register",
+      "wordiness"
+    ],
+    "rule_ids": [
+      "E21",
+      "E23",
+      "E25"
+    ],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S4",
+    "section": "Abstract",
+    "status": "applied",
+    "change_id": "C3",
+    "original": "The model was trained on 1,000 images for 20 epoch at a learning rate of 0.001.",
+    "revised": "The model was trained on 1,000 images for 20 epochs at a learning rate of 0.001.",
+    "candidate": null,
+    "edit_types": [
+      "grammar"
+    ],
+    "rule_ids": [
+      "E33"
+    ],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S5",
+    "section": "Abstract",
+    "status": "applied",
+    "change_id": "C4",
+    "original": "Accuracy was 92.5 % on the test set (Fig. 2).",
+    "revised": "Accuracy was 92.5% on the test set (Fig. 2).",
+    "candidate": null,
+    "edit_types": [
+      "typography"
+    ],
+    "rule_ids": [
+      "E08"
+    ],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S6",
+    "section": "Abstract",
+    "status": "applied",
+    "change_id": "C5",
+    "original": "These findings suggests that the approach is very effective.",
+    "revised": "These findings suggest that the approach is very effective.",
+    "candidate": null,
+    "edit_types": [
+      "grammar"
+    ],
+    "rule_ids": [
+      "E11"
+    ],
+    "violations": [],
+    "flags": [
+      "F06"
+    ]
+  },
+  {
+    "id": "S7",
+    "section": "Abstract",
+    "status": "applied",
+    "change_id": "C6",
+    "original": "A hour was needed for training.",
+    "revised": "An hour was needed for training.",
+    "candidate": null,
+    "edit_types": [
+      "grammar"
+    ],
+    "rule_ids": [
+      "E34"
+    ],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S8",
+    "section": "Abstract",
+    "status": "applied",
+    "change_id": "C7",
+    "original": "We use multi head attention in the encoder.",
+    "revised": "We use multi-head attention in the encoder.",
+    "candidate": null,
+    "edit_types": [
+      "terminology"
+    ],
+    "rule_ids": [
+      "T01"
+    ],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S9",
+    "section": "Methods",
+    "status": "unchanged",
+    "change_id": null,
+    "original": "# Methods",
+    "revised": "# Methods",
+    "candidate": null,
+    "edit_types": [],
+    "rule_ids": [],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S10",
+    "section": "Methods",
+    "status": "applied",
+    "change_id": "C8",
+    "original": "We use multi head attention and a CNN encoder.",
+    "revised": "We use multi-head attention and a CNN encoder.",
+    "candidate": null,
+    "edit_types": [
+      "terminology"
+    ],
+    "rule_ids": [
+      "T01"
+    ],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S11",
+    "section": "Methods",
+    "status": "applied",
+    "change_id": "C9",
+    "original": "The CNN model was trained with 5mL batches.",
+    "revised": "The CNN model was trained with 5 mL batches.",
+    "candidate": null,
+    "edit_types": [
+      "typography"
+    ],
+    "rule_ids": [
+      "E09"
+    ],
+    "violations": [],
+    "flags": []
+  },
+  {
+    "id": "S12",
+    "section": "Methods",
+    "status": "applied",
+    "change_id": "C10",
+    "original": "Our results indicates that the method may reduce the error rate by 15% [12, 13].",
+    "revised": "Our results indicate that the method may reduce the error rate by 15% [12, 13].",
+    "candidate": null,
+    "edit_types": [
+      "grammar"
+    ],
+    "rule_ids": [
+      "E11"
+    ],
+    "violations": [],
+    "flags": []
+  }
+]

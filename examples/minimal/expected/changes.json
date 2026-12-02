@@ -1,0 +1,203 @@
+[
+  {
+    "id": "C1",
+    "section": "Abstract",
+    "status": "applied",
+    "original": "The results shows that the proposed method significantly improve the accuracy on the benchmark [12].",
+    "revised": "The results show that the proposed method significantly improves the accuracy on the benchmark [12].",
+    "edits": [
+      {
+        "rule": "E11",
+        "type": "grammar",
+        "from": "results shows",
+        "to": "results show",
+        "reason": "subject-verb agreement"
+      },
+      {
+        "rule": "E32",
+        "type": "grammar",
+        "from": "method significantly improve",
+        "to": "method significantly improves",
+        "reason": "subject-verb agreement"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C2",
+    "section": "Abstract",
+    "status": "applied",
+    "original": "We utilize a large number of samples in order to evaluate the model.",
+    "revised": "We use many samples to evaluate the model.",
+    "edits": [
+      {
+        "rule": "E21",
+        "type": "wordiness",
+        "from": "in order to",
+        "to": "to",
+        "reason": "concise phrasing"
+      },
+      {
+        "rule": "E23",
+        "type": "wordiness",
+        "from": "a large number of",
+        "to": "many",
+        "reason": "concise phrasing"
+      },
+      {
+        "rule": "E25",
+        "type": "register",
+        "from": "utilize",
+        "to": "use",
+        "reason": "plain academic verb 'use'"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C3",
+    "section": "Abstract",
+    "status": "applied",
+    "original": "The model was trained on 1,000 images for 20 epoch at a learning rate of 0.001.",
+    "revised": "The model was trained on 1,000 images for 20 epochs at a learning rate of 0.001.",
+    "edits": [
+      {
+        "rule": "E33",
+        "type": "grammar",
+        "from": "20 epoch",
+        "to": "20 epochs",
+        "reason": "countable noun after a number > 1"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C4",
+    "section": "Abstract",
+    "status": "applied",
+    "original": "Accuracy was 92.5 % on the test set (Fig. 2).",
+    "revised": "Accuracy was 92.5% on the test set (Fig. 2).",
+    "edits": [
+      {
+        "rule": "E08",
+        "type": "typography",
+        "from": "5 %",
+        "to": "5%",
+        "reason": "no space between number and percent sign"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C5",
+    "section": "Abstract",
+    "status": "applied",
+    "original": "These findings suggests that the approach is very effective.",
+    "revised": "These findings suggest that the approach is very effective.",
+    "edits": [
+      {
+        "rule": "E11",
+        "type": "grammar",
+        "from": "findings suggests",
+        "to": "findings suggest",
+        "reason": "subject-verb agreement"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C6",
+    "section": "Abstract",
+    "status": "applied",
+    "original": "A hour was needed for training.",
+    "revised": "An hour was needed for training.",
+    "edits": [
+      {
+        "rule": "E34",
+        "type": "grammar",
+        "from": "A hour",
+        "to": "An hour",
+        "reason": "use 'an' before a silent h"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C7",
+    "section": "Abstract",
+    "status": "applied",
+    "original": "We use multi head attention in the encoder.",
+    "revised": "We use multi-head attention in the encoder.",
+    "edits": [
+      {
+        "rule": "T01",
+        "type": "terminology",
+        "from": "multi head attention",
+        "to": "multi-head attention",
+        "reason": "glossary: keep one canonical form"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C8",
+    "section": "Methods",
+    "status": "applied",
+    "original": "We use multi head attention and a CNN encoder.",
+    "revised": "We use multi-head attention and a CNN encoder.",
+    "edits": [
+      {
+        "rule": "T01",
+        "type": "terminology",
+        "from": "multi head attention",
+        "to": "multi-head attention",
+        "reason": "glossary: keep one canonical form"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C9",
+    "section": "Methods",
+    "status": "applied",
+    "original": "The CNN model was trained with 5mL batches.",
+    "revised": "The CNN model was trained with 5 mL batches.",
+    "edits": [
+      {
+        "rule": "E09",
+        "type": "typography",
+        "from": "5mL",
+        "to": "5 mL",
+        "reason": "space between number and unit"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  },
+  {
+    "id": "C10",
+    "section": "Methods",
+    "status": "applied",
+    "original": "Our results indicates that the method may reduce the error rate by 15% [12, 13].",
+    "revised": "Our results indicate that the method may reduce the error rate by 15% [12, 13].",
+    "edits": [
+      {
+        "rule": "E11",
+        "type": "grammar",
+        "from": "results indicates",
+        "to": "results indicate",
+        "reason": "subject-verb agreement"
+      }
+    ],
+    "violations": [],
+    "reason": ""
+  }
+]
