@@ -1,0 +1,14 @@
+{
+    "case_id":  "example-synthetic-notenet",
+    "output_contract":  {
+                            "paper_card":  "论文卡片",
+                            "sections":  "章节笔记",
+                            "knowledge_points":  "知识点",
+                            "speaker_notes":  "讲稿",
+                            "status":  "状态",
+                            "slides":  "幻灯片",
+                            "evidence":  "证据",
+                            "uncertainty":  "不确定"
+                        },
+    "task":  "SYNTHETIC EXAMPLE (not an official case). Turn the paper into section-aligned structured notes with page anchors."
+}

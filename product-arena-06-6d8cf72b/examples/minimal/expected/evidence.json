@@ -1,0 +1,211 @@
+[
+    {
+        "eid":  "E1",
+        "page":  1,
+        "quote":  "We study whether structured reading notes can keep a paper\u0027s own section order and page anchors.",
+        "role":  "research_question",
+        "ref":  "S1-P1",
+        "section":  "S1",
+        "section_title":  "Abstract",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E2",
+        "page":  1,
+        "quote":  "On a synthetic benchmark of 12 papers, notes built by NoteNet recover 92% of key claims with page anchors, 8 points above a flat summary baseline.",
+        "role":  "data",
+        "ref":  "S1-P1",
+        "section":  "S1",
+        "section_title":  "Abstract",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E3",
+        "page":  1,
+        "quote":  "We segment the paper by headings and font size, then fill one card per field and keep every value as a verbatim sentence with its page and paragraph id.",
+        "role":  "method",
+        "ref":  "S3-P1",
+        "section":  "S3",
+        "section_title":  "Approach",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E4",
+        "page":  1,
+        "quote":  "All runs use the Adam optimizer with a learning rate of 0.001 for 20 epochs.",
+        "role":  "conditions",
+        "ref":  "S3-P1",
+        "section":  "S3",
+        "section_title":  "Approach",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E5",
+        "page":  1,
+        "quote":  "Notes built by NoteNet reach 92% claim coverage and 0 unverified quotes, against 74% coverage for a flat summary baseline.",
+        "role":  "findings",
+        "ref":  "S4-P1",
+        "section":  "S4",
+        "section_title":  "Experiments",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E6",
+        "page":  2,
+        "quote":  "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+        "role":  "limitations",
+        "ref":  "S6-P1",
+        "section":  "S6",
+        "section_title":  "Limitations",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E7",
+        "page":  1,
+        "quote":  "Reading notes often lose the paper\u0027s own structure: a flat summary mixes results with background and drops the page where each claim was made.",
+        "role":  "purpose",
+        "ref":  "S2-P1",
+        "section":  "S2",
+        "section_title":  "Introduction",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E8",
+        "page":  1,
+        "quote":  "This document is synthetic and exists only to show the interface.",
+        "role":  "key_point",
+        "ref":  "S2-P1",
+        "section":  "S2",
+        "section_title":  "Introduction",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E9",
+        "page":  1,
+        "quote":  "We segment the paper by headings and font size, then fill one card per field and keep every value as a verbatim sentence with its page and paragraph id.",
+        "role":  "purpose",
+        "ref":  "S3-P1",
+        "section":  "S3",
+        "section_title":  "Approach",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E10",
+        "page":  1,
+        "quote":  "All runs use the Adam optimizer with a learning rate of 0.001 for 20 epochs.",
+        "role":  "key_point",
+        "ref":  "S3-P1",
+        "section":  "S3",
+        "section_title":  "Approach",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E11",
+        "page":  1,
+        "quote":  "We evaluate on 12 synthetic papers.",
+        "role":  "purpose",
+        "ref":  "S4-P1",
+        "section":  "S4",
+        "section_title":  "Experiments",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E12",
+        "page":  1,
+        "quote":  "Notes built by NoteNet reach 92% claim coverage and 0 unverified quotes, against 74% coverage for a flat summary baseline.",
+        "role":  "key_point",
+        "ref":  "S4-P1",
+        "section":  "S4",
+        "section_title":  "Experiments",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E13",
+        "page":  1,
+        "quote":  "Numbers are invented for the example.",
+        "role":  "key_point",
+        "ref":  "S4-P1",
+        "section":  "S4",
+        "section_title":  "Experiments",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E14",
+        "page":  2,
+        "quote":  "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+        "role":  "purpose",
+        "ref":  "S6-P1",
+        "section":  "S6",
+        "section_title":  "Limitations",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E15",
+        "page":  2,
+        "quote":  "The coverage numbers do not transfer to real papers, and scanned PDFs are out of scope.",
+        "role":  "key_point",
+        "ref":  "S6-P1",
+        "section":  "S6",
+        "section_title":  "Limitations",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E16",
+        "page":  2,
+        "quote":  "NoteNet is a placeholder and claims nothing beyond the demonstration.",
+        "role":  "purpose",
+        "ref":  "S7-P1",
+        "section":  "S7",
+        "section_title":  "Conclusion",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E17",
+        "page":  1,
+        "quote":  "Numbers are invented for the example.",
+        "role":  "knowledge",
+        "ref":  "S4-P1",
+        "section":  "S4",
+        "section_title":  "",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E18",
+        "page":  2,
+        "quote":  "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+        "role":  "knowledge",
+        "ref":  "S6-P1",
+        "section":  "S6",
+        "section_title":  "",
+        "verified":  true,
+        "verify_mode":  "exact"
+    },
+    {
+        "eid":  "E19",
+        "page":  2,
+        "quote":  "NoteNet is a placeholder and claims nothing beyond the demonstration.",
+        "role":  "knowledge",
+        "ref":  "S7-P1",
+        "section":  "S7",
+        "section_title":  "",
+        "verified":  true,
+        "verify_mode":  "exact"
+    }
+]

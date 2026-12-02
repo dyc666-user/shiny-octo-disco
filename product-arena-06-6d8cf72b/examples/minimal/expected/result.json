@@ -1,0 +1,694 @@
+{
+  "case_id": "example-synthetic-notenet",
+  "status": "success",
+  "task": "SYNTHETIC EXAMPLE (not an official case). Turn the paper into section-aligned structured notes with page anchors.",
+  "paper": {
+    "title": "NoteNet: A Synthetic Paper for Structured Reading Notes",
+    "authors": [
+      "A. Example",
+      "B. Sample"
+    ],
+    "affiliations": [
+      "Institute of Demonstration, Example University"
+    ],
+    "doi": null,
+    "arxiv": null,
+    "venue": null,
+    "pages": 2,
+    "source_file": "paper.pdf"
+  },
+  "document": {
+    "page_count": 2,
+    "sections": [
+      {
+        "id": "S1",
+        "title": "Abstract",
+        "page_start": 1,
+        "page_end": 1,
+        "paragraphs": 1
+      },
+      {
+        "id": "S2",
+        "title": "Introduction",
+        "page_start": 1,
+        "page_end": 1,
+        "paragraphs": 1
+      },
+      {
+        "id": "S3",
+        "title": "Approach",
+        "page_start": 1,
+        "page_end": 1,
+        "paragraphs": 1
+      },
+      {
+        "id": "S4",
+        "title": "Experiments",
+        "page_start": 1,
+        "page_end": 1,
+        "paragraphs": 1
+      },
+      {
+        "id": "S5",
+        "title": "Method",
+        "page_start": 1,
+        "page_end": 2,
+        "paragraphs": 0
+      },
+      {
+        "id": "S6",
+        "title": "Limitations",
+        "page_start": 2,
+        "page_end": 2,
+        "paragraphs": 1
+      },
+      {
+        "id": "S7",
+        "title": "Conclusion",
+        "page_start": 2,
+        "page_end": 2,
+        "paragraphs": 1
+      },
+      {
+        "id": "S8",
+        "title": "References",
+        "page_start": 2,
+        "page_end": 2,
+        "paragraphs": 1
+      }
+    ]
+  },
+  "card": {
+    "research_question": {
+      "label": "研究问题",
+      "entry": {
+        "field": "research_question",
+        "text": "We study whether structured reading notes can keep a paper's own section order and page anchors.",
+        "page": 1,
+        "section": "S1",
+        "section_title": "Abstract",
+        "para": "S1-P1",
+        "why": "cue: we propose/study/this paper"
+      }
+    },
+    "contributions": {
+      "label": "主要贡献",
+      "entry": null
+    },
+    "data": {
+      "label": "数据与评测集",
+      "entry": {
+        "field": "data",
+        "text": "On a synthetic benchmark of 12 papers, notes built by NoteNet recover 92% of key claims with page anchors, 8 points above a flat summary baseline.",
+        "page": 1,
+        "section": "S1",
+        "section_title": "Abstract",
+        "para": "S1-P1",
+        "why": "cue: dataset/benchmark"
+      }
+    },
+    "method": {
+      "label": "方法与模型",
+      "entry": {
+        "field": "method",
+        "text": "We segment the paper by headings and font size, then fill one card per field and keep every value as a verbatim sentence with its page and paragraph id.",
+        "page": 1,
+        "section": "S3",
+        "section_title": "Approach",
+        "para": "S3-P1",
+        "why": "cue: we train/model/algorithm"
+      }
+    },
+    "conditions": {
+      "label": "训练与实验条件",
+      "entry": {
+        "field": "conditions",
+        "text": "All runs use the Adam optimizer with a learning rate of 0.001 for 20 epochs.",
+        "page": 1,
+        "section": "S3",
+        "section_title": "Approach",
+        "para": "S3-P1",
+        "why": "cue: hyperparameter/GPU/time"
+      }
+    },
+    "findings": {
+      "label": "主要发现",
+      "entry": {
+        "field": "findings",
+        "text": "Notes built by NoteNet reach 92% claim coverage and 0 unverified quotes, against 74% coverage for a flat summary baseline.",
+        "page": 1,
+        "section": "S4",
+        "section_title": "Experiments",
+        "para": "S4-P1",
+        "why": "cue: improve/achieve + number"
+      }
+    },
+    "metrics": {
+      "label": "指标",
+      "values": [
+        "coverage"
+      ],
+      "pages": [
+        1
+      ],
+      "entry": null
+    },
+    "limitations": {
+      "label": "局限与前提",
+      "entries": [
+        {
+          "field": "limitations",
+          "text": "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+          "page": 2,
+          "section": "S6",
+          "section_title": "Limitations",
+          "para": "S6-P1",
+          "why": "section: limitations/discussion"
+        }
+      ]
+    },
+    "reported_fields": [
+      "research_question",
+      "data",
+      "method",
+      "conditions",
+      "findings",
+      "metrics"
+    ],
+    "missing_fields": [
+      "contributions"
+    ]
+  },
+  "section_notes": [
+    {
+      "id": "S2",
+      "title": "Introduction",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "paragraphs": 1,
+      "chars": 208,
+      "purpose": {
+        "field": "purpose",
+        "text": "Reading notes often lose the paper's own structure: a flat summary mixes results with background and drops the page where each claim was made.",
+        "page": 1,
+        "section": "S2",
+        "section_title": "Introduction",
+        "para": "S2-P1",
+        "why": "first sentence of the section"
+      },
+      "key_points": [
+        {
+          "field": "key_point",
+          "text": "This document is synthetic and exists only to show the interface.",
+          "page": 1,
+          "section": "S2",
+          "section_title": "Introduction",
+          "para": "S2-P1",
+          "why": "top sentence by cue/number score"
+        }
+      ],
+      "tables": [
+        "Table 1"
+      ],
+      "figures": []
+    },
+    {
+      "id": "S3",
+      "title": "Approach",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "paragraphs": 1,
+      "chars": 229,
+      "purpose": {
+        "field": "purpose",
+        "text": "We segment the paper by headings and font size, then fill one card per field and keep every value as a verbatim sentence with its page and paragraph id.",
+        "page": 1,
+        "section": "S3",
+        "section_title": "Approach",
+        "para": "S3-P1",
+        "why": "first sentence of the section"
+      },
+      "key_points": [
+        {
+          "field": "key_point",
+          "text": "All runs use the Adam optimizer with a learning rate of 0.001 for 20 epochs.",
+          "page": 1,
+          "section": "S3",
+          "section_title": "Approach",
+          "para": "S3-P1",
+          "why": "top sentence by cue/number score"
+        }
+      ],
+      "tables": [
+        "Table 1"
+      ],
+      "figures": []
+    },
+    {
+      "id": "S4",
+      "title": "Experiments",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "paragraphs": 1,
+      "chars": 231,
+      "purpose": {
+        "field": "purpose",
+        "text": "We evaluate on 12 synthetic papers.",
+        "page": 1,
+        "section": "S4",
+        "section_title": "Experiments",
+        "para": "S4-P1",
+        "why": "first sentence of the section"
+      },
+      "key_points": [
+        {
+          "field": "key_point",
+          "text": "Notes built by NoteNet reach 92% claim coverage and 0 unverified quotes, against 74% coverage for a flat summary baseline.",
+          "page": 1,
+          "section": "S4",
+          "section_title": "Experiments",
+          "para": "S4-P1",
+          "why": "top sentence by cue/number score"
+        },
+        {
+          "field": "key_point",
+          "text": "Numbers are invented for the example.",
+          "page": 1,
+          "section": "S4",
+          "section_title": "Experiments",
+          "para": "S4-P1",
+          "why": "top sentence by cue/number score"
+        }
+      ],
+      "tables": [
+        "Table 1"
+      ],
+      "figures": []
+    },
+    {
+      "id": "S6",
+      "title": "Limitations",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "paragraphs": 1,
+      "chars": 166,
+      "purpose": {
+        "field": "purpose",
+        "text": "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+        "page": 2,
+        "section": "S6",
+        "section_title": "Limitations",
+        "para": "S6-P1",
+        "why": "first sentence of the section"
+      },
+      "key_points": [
+        {
+          "field": "key_point",
+          "text": "The coverage numbers do not transfer to real papers, and scanned PDFs are out of scope.",
+          "page": 2,
+          "section": "S6",
+          "section_title": "Limitations",
+          "para": "S6-P1",
+          "why": "top sentence by cue/number score"
+        }
+      ],
+      "tables": [],
+      "figures": []
+    },
+    {
+      "id": "S7",
+      "title": "Conclusion",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "paragraphs": 1,
+      "chars": 69,
+      "purpose": {
+        "field": "purpose",
+        "text": "NoteNet is a placeholder and claims nothing beyond the demonstration.",
+        "page": 2,
+        "section": "S7",
+        "section_title": "Conclusion",
+        "para": "S7-P1",
+        "why": "first sentence of the section"
+      },
+      "key_points": [],
+      "tables": [],
+      "figures": []
+    }
+  ],
+  "knowledge_points": [
+    {
+      "id": "K1",
+      "concept": "Numbers",
+      "definition": "Numbers are invented for the example.",
+      "kind": "definition",
+      "page": 1,
+      "section": "S4",
+      "para": "S4-P1"
+    },
+    {
+      "id": "K2",
+      "concept": "The evaluation",
+      "definition": "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+      "kind": "definition",
+      "page": 2,
+      "section": "S6",
+      "para": "S6-P1"
+    },
+    {
+      "id": "K3",
+      "concept": "NoteNet",
+      "definition": "NoteNet is a placeholder and claims nothing beyond the demonstration.",
+      "kind": "definition",
+      "page": 2,
+      "section": "S7",
+      "para": "S7-P1"
+    }
+  ],
+  "evidence": [
+    {
+      "eid": "E1",
+      "page": 1,
+      "quote": "We study whether structured reading notes can keep a paper's own section order and page anchors.",
+      "role": "research_question",
+      "ref": "S1-P1",
+      "section": "S1",
+      "section_title": "Abstract",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E2",
+      "page": 1,
+      "quote": "On a synthetic benchmark of 12 papers, notes built by NoteNet recover 92% of key claims with page anchors, 8 points above a flat summary baseline.",
+      "role": "data",
+      "ref": "S1-P1",
+      "section": "S1",
+      "section_title": "Abstract",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E3",
+      "page": 1,
+      "quote": "We segment the paper by headings and font size, then fill one card per field and keep every value as a verbatim sentence with its page and paragraph id.",
+      "role": "method",
+      "ref": "S3-P1",
+      "section": "S3",
+      "section_title": "Approach",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E4",
+      "page": 1,
+      "quote": "All runs use the Adam optimizer with a learning rate of 0.001 for 20 epochs.",
+      "role": "conditions",
+      "ref": "S3-P1",
+      "section": "S3",
+      "section_title": "Approach",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E5",
+      "page": 1,
+      "quote": "Notes built by NoteNet reach 92% claim coverage and 0 unverified quotes, against 74% coverage for a flat summary baseline.",
+      "role": "findings",
+      "ref": "S4-P1",
+      "section": "S4",
+      "section_title": "Experiments",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E6",
+      "page": 2,
+      "quote": "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+      "role": "limitations",
+      "ref": "S6-P1",
+      "section": "S6",
+      "section_title": "Limitations",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E7",
+      "page": 1,
+      "quote": "Reading notes often lose the paper's own structure: a flat summary mixes results with background and drops the page where each claim was made.",
+      "role": "purpose",
+      "ref": "S2-P1",
+      "section": "S2",
+      "section_title": "Introduction",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E8",
+      "page": 1,
+      "quote": "This document is synthetic and exists only to show the interface.",
+      "role": "key_point",
+      "ref": "S2-P1",
+      "section": "S2",
+      "section_title": "Introduction",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E9",
+      "page": 1,
+      "quote": "We segment the paper by headings and font size, then fill one card per field and keep every value as a verbatim sentence with its page and paragraph id.",
+      "role": "purpose",
+      "ref": "S3-P1",
+      "section": "S3",
+      "section_title": "Approach",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E10",
+      "page": 1,
+      "quote": "All runs use the Adam optimizer with a learning rate of 0.001 for 20 epochs.",
+      "role": "key_point",
+      "ref": "S3-P1",
+      "section": "S3",
+      "section_title": "Approach",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E11",
+      "page": 1,
+      "quote": "We evaluate on 12 synthetic papers.",
+      "role": "purpose",
+      "ref": "S4-P1",
+      "section": "S4",
+      "section_title": "Experiments",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E12",
+      "page": 1,
+      "quote": "Notes built by NoteNet reach 92% claim coverage and 0 unverified quotes, against 74% coverage for a flat summary baseline.",
+      "role": "key_point",
+      "ref": "S4-P1",
+      "section": "S4",
+      "section_title": "Experiments",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E13",
+      "page": 1,
+      "quote": "Numbers are invented for the example.",
+      "role": "key_point",
+      "ref": "S4-P1",
+      "section": "S4",
+      "section_title": "Experiments",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E14",
+      "page": 2,
+      "quote": "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+      "role": "purpose",
+      "ref": "S6-P1",
+      "section": "S6",
+      "section_title": "Limitations",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E15",
+      "page": 2,
+      "quote": "The coverage numbers do not transfer to real papers, and scanned PDFs are out of scope.",
+      "role": "key_point",
+      "ref": "S6-P1",
+      "section": "S6",
+      "section_title": "Limitations",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E16",
+      "page": 2,
+      "quote": "NoteNet is a placeholder and claims nothing beyond the demonstration.",
+      "role": "purpose",
+      "ref": "S7-P1",
+      "section": "S7",
+      "section_title": "Conclusion",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E17",
+      "page": 1,
+      "quote": "Numbers are invented for the example.",
+      "role": "knowledge",
+      "ref": "S4-P1",
+      "section": "S4",
+      "section_title": "",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E18",
+      "page": 2,
+      "quote": "The evaluation is synthetic and small: 12 invented papers with clean headings.",
+      "role": "knowledge",
+      "ref": "S6-P1",
+      "section": "S6",
+      "section_title": "",
+      "verified": true,
+      "verify_mode": "exact"
+    },
+    {
+      "eid": "E19",
+      "page": 2,
+      "quote": "NoteNet is a placeholder and claims nothing beyond the demonstration.",
+      "role": "knowledge",
+      "ref": "S7-P1",
+      "section": "S7",
+      "section_title": "",
+      "verified": true,
+      "verify_mode": "exact"
+    }
+  ],
+  "verification": {
+    "checked": 19,
+    "unverified": 0,
+    "failures": [],
+    "by_role": {
+      "conditions": 1,
+      "data": 1,
+      "findings": 1,
+      "key_point": 5,
+      "knowledge": 3,
+      "limitations": 1,
+      "method": 1,
+      "purpose": 5,
+      "research_question": 1
+    }
+  },
+  "uncertainty": [
+    "主要贡献：原文未明确报告，未填写"
+  ],
+  "sources": [
+    {
+      "file": "paper.pdf",
+      "sha256": "3eebd1d0790606b7ba1ffb653ed0cadc7a516a8006bad35ad9b0768eadbd71af",
+      "pages": 2,
+      "backend": "pdftotext"
+    }
+  ],
+  "change_log": [
+    {
+      "step": "extract",
+      "pages": 2,
+      "sections": 8
+    },
+    {
+      "step": "notes",
+      "fields": 6,
+      "section_notes": 5,
+      "knowledge_points": 3
+    },
+    {
+      "step": "verify",
+      "checked": 19,
+      "unverified": 0
+    }
+  ],
+  "paper_card": {
+    "title": "NoteNet: A Synthetic Paper for Structured Reading Notes",
+    "authors": [
+      "A. Example",
+      "B. Sample"
+    ],
+    "affiliations": [
+      "Institute of Demonstration, Example University"
+    ],
+    "doi": null,
+    "arxiv": null,
+    "venue": null,
+    "pages": 2,
+    "source_file": "paper.pdf"
+  },
+  "sections": "",
+  "speaker_notes": "",
+  "slides": "",
+  "contract_map": {
+    "fields": {
+      "paper_card": {
+        "from": "paper",
+        "how": "substring:paper",
+        "description": "论文卡片"
+      },
+      "sections": {
+        "from": "sections",
+        "how": "exact",
+        "description": "章节笔记"
+      },
+      "knowledge_points": {
+        "from": "knowledge_points",
+        "how": "exact",
+        "description": "知识点"
+      },
+      "speaker_notes": {
+        "from": "speaker_notes",
+        "how": "exact",
+        "description": "讲稿"
+      },
+      "status": {
+        "from": "status",
+        "how": "exact",
+        "description": "状态"
+      },
+      "slides": {
+        "from": "slides",
+        "how": "exact",
+        "description": "幻灯片"
+      },
+      "evidence": {
+        "from": "evidence",
+        "how": "exact",
+        "description": "证据"
+      },
+      "uncertainty": {
+        "from": "uncertainty",
+        "how": "exact",
+        "description": "不确定"
+      }
+    },
+    "coverage": 1.0,
+    "declared": 8,
+    "filled": 8
+  }
+}
