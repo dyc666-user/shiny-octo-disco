@@ -1,0 +1,140 @@
+{
+  "segments": 7,
+  "translated": 7,
+  "coverage": 1.0,
+  "missing_ids": [],
+  "missing_count": 0,
+  "extra_ids": [],
+  "duplicate_ids": [],
+  "placeholder_fail": 0,
+  "number_fail": 0,
+  "citation_fail": 0,
+  "glossary_fail_segments": 0,
+  "glossary_term_occurrences": 6,
+  "glossary_term_missing": 0,
+  "glossary_compliance": 1.0,
+  "errors": 0,
+  "warnings": 0,
+  "review": 0,
+  "issues": [],
+  "per_segment": [
+    {
+      "id": "S1-P1",
+      "page": 1,
+      "section": "Abstract",
+      "status": "ok",
+      "glossary": {
+        "terms_in_source": [
+          {
+            "term": "translation",
+            "zh": "翻译",
+            "source_hits": 2
+          },
+          {
+            "term": "accuracy",
+            "zh": "准确率",
+            "source_hits": 1
+          },
+          {
+            "term": "baseline",
+            "zh": "基线",
+            "source_hits": 1
+          }
+        ],
+        "missing": [],
+        "compliance": 1.0
+      },
+      "cjk_ratio": 0.664
+    },
+    {
+      "id": "S2-P1",
+      "page": 1,
+      "section": "Introduction",
+      "status": "ok",
+      "glossary": {
+        "terms_in_source": [],
+        "missing": [],
+        "compliance": null
+      },
+      "cjk_ratio": 0.915
+    },
+    {
+      "id": "F1-CAP",
+      "page": 1,
+      "section": "图 1",
+      "status": "ok",
+      "glossary": {
+        "terms_in_source": [],
+        "missing": [],
+        "compliance": null
+      },
+      "cjk_ratio": 0.429
+    },
+    {
+      "id": "T1-CAP",
+      "page": 1,
+      "section": "表 Table 1",
+      "status": "ok",
+      "glossary": {
+        "terms_in_source": [
+          {
+            "term": "accuracy",
+            "zh": "准确率",
+            "source_hits": 1
+          }
+        ],
+        "missing": [],
+        "compliance": 1.0
+      },
+      "cjk_ratio": 0.455
+    },
+    {
+      "id": "S5-P1",
+      "page": 2,
+      "section": "Conclusion",
+      "status": "ok",
+      "glossary": {
+        "terms_in_source": [],
+        "missing": [],
+        "compliance": null
+      },
+      "cjk_ratio": 0.679
+    },
+    {
+      "id": "S3-P1",
+      "page": 1,
+      "section": "Method",
+      "status": "ok",
+      "glossary": {
+        "terms_in_source": [
+          {
+            "term": "convolution",
+            "zh": "卷积",
+            "source_hits": 1
+          }
+        ],
+        "missing": [],
+        "compliance": 1.0
+      },
+      "cjk_ratio": 0.515
+    },
+    {
+      "id": "T1-HEAD",
+      "page": 1,
+      "section": "表 Table 1 第 1 行",
+      "status": "ok",
+      "glossary": {
+        "terms_in_source": [
+          {
+            "term": "accuracy",
+            "zh": "准确率",
+            "source_hits": 1
+          }
+        ],
+        "missing": [],
+        "compliance": 1.0
+      },
+      "cjk_ratio": 0.833
+    }
+  ]
+}

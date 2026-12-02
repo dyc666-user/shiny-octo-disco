@@ -1,0 +1,12 @@
+{
+    "case_id":  "example-synthetic-echonet",
+    "output_contract":  {
+                            "status":  "运行状态",
+                            "qa":  "核验指标",
+                            "translation":  "段落级译文",
+                            "uncertainty":  "不确定项",
+                            "glossary":  "术语表",
+                            "segments":  "段落对齐"
+                        },
+    "task":  "SYNTHETIC EXAMPLE (not an official case). Translate the paper into Chinese, keep terminology consistent, and return paragraph-aligned bilingual output."
+}

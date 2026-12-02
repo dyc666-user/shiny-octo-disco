@@ -1,0 +1,49 @@
+term,zh,notes,count,status
+attention,注意力,seed dictionary,,locked
+self-attention,自注意力,seed dictionary,,locked
+multi-head attention,多头注意力,seed dictionary,,locked
+transformer,Transformer,seed dictionary,,locked
+encoder,编码器,seed dictionary,,locked
+decoder,解码器,seed dictionary,,locked
+embedding,嵌入,seed dictionary,,locked
+positional encoding,位置编码,seed dictionary,,locked
+layer normalization,层归一化,seed dictionary,,locked
+residual connection,残差连接,seed dictionary,,locked
+feed-forward,前馈,seed dictionary,,locked
+fine-tuning,微调,seed dictionary,,locked
+pre-training,预训练,seed dictionary,,locked
+pretraining,预训练,seed dictionary,,locked
+benchmark,基准,seed dictionary,,locked
+dataset,数据集,seed dictionary,,locked
+baseline,基线,seed dictionary,,locked
+ablation,消融,seed dictionary,,locked
+hyperparameter,超参数,seed dictionary,,locked
+inference,推理,seed dictionary,,locked
+gradient,梯度,seed dictionary,,locked
+regularization,正则化,seed dictionary,,locked
+dropout,丢弃,seed dictionary,,locked
+accuracy,准确率,seed dictionary,,locked
+perplexity,困惑度,seed dictionary,,locked
+state-of-the-art,最优,seed dictionary,,locked
+convergence,收敛,seed dictionary,,locked
+generalization,泛化,seed dictionary,,locked
+throughput,吞吐量,seed dictionary,,locked
+latency,延迟,seed dictionary,,locked
+supervised,有监督,seed dictionary,,locked
+unsupervised,无监督,seed dictionary,,locked
+reinforcement learning,强化学习,seed dictionary,,locked
+convolution,卷积,seed dictionary,,locked
+pooling,池化,seed dictionary,,locked
+batch normalization,批归一化,seed dictionary,,locked
+loss function,损失函数,seed dictionary,,locked
+objective function,目标函数,seed dictionary,,locked
+training set,训练集,seed dictionary,,locked
+validation set,验证集,seed dictionary,,locked
+test set,测试集,seed dictionary,,locked
+annotation,标注,seed dictionary,,locked
+corpus,语料库,seed dictionary,,locked
+tokenization,分词,seed dictionary,,locked
+vocabulary,词表,seed dictionary,,locked
+translation,翻译,seed dictionary,,locked
+sequence-to-sequence,序列到序列,seed dictionary,,locked
+machine translation,机器翻译,seed dictionary,,locked
