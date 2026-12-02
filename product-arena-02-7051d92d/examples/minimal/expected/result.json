@@ -1,0 +1,673 @@
+{
+  "case_id": "example-academic-polish",
+  "status": "success",
+  "task": "EXAMPLE (synthetic): polish the manuscript, keep numbers/citations/hedging, and return a sentence-level change log. Not a benchmark result.",
+  "language": "en",
+  "manuscript": {
+    "name": "manuscript.md",
+    "format": "md",
+    "path": "manuscript.md",
+    "sentences": 12
+  },
+  "polished_text": "# Abstract\n\nThe results show that the proposed method significantly improves the accuracy on the benchmark [12]. We use many samples to evaluate the model. The model was trained on 1,000 images for 20 epochs at a learning rate of 0.001. Accuracy was 92.5% on the test set (Fig. 2). These findings suggest that the approach is very effective. An hour was needed for training. We use multi-head attention in the encoder.\n\n# Methods\n\nWe use multi-head attention and a CNN encoder. The CNN model was trained with 5 mL batches. Our results indicate that the method may reduce the error rate by 15% [12, 13].\n",
+  "polished_path": "polished.md",
+  "changes": [
+    {
+      "id": "C1",
+      "section": "Abstract",
+      "status": "applied",
+      "original": "The results shows that the proposed method significantly improve the accuracy on the benchmark [12].",
+      "revised": "The results show that the proposed method significantly improves the accuracy on the benchmark [12].",
+      "edits": [
+        {
+          "rule": "E11",
+          "type": "grammar",
+          "from": "results shows",
+          "to": "results show",
+          "reason": "subject-verb agreement"
+        },
+        {
+          "rule": "E32",
+          "type": "grammar",
+          "from": "method significantly improve",
+          "to": "method significantly improves",
+          "reason": "subject-verb agreement"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C2",
+      "section": "Abstract",
+      "status": "applied",
+      "original": "We utilize a large number of samples in order to evaluate the model.",
+      "revised": "We use many samples to evaluate the model.",
+      "edits": [
+        {
+          "rule": "E21",
+          "type": "wordiness",
+          "from": "in order to",
+          "to": "to",
+          "reason": "concise phrasing"
+        },
+        {
+          "rule": "E23",
+          "type": "wordiness",
+          "from": "a large number of",
+          "to": "many",
+          "reason": "concise phrasing"
+        },
+        {
+          "rule": "E25",
+          "type": "register",
+          "from": "utilize",
+          "to": "use",
+          "reason": "plain academic verb 'use'"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C3",
+      "section": "Abstract",
+      "status": "applied",
+      "original": "The model was trained on 1,000 images for 20 epoch at a learning rate of 0.001.",
+      "revised": "The model was trained on 1,000 images for 20 epochs at a learning rate of 0.001.",
+      "edits": [
+        {
+          "rule": "E33",
+          "type": "grammar",
+          "from": "20 epoch",
+          "to": "20 epochs",
+          "reason": "countable noun after a number > 1"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C4",
+      "section": "Abstract",
+      "status": "applied",
+      "original": "Accuracy was 92.5 % on the test set (Fig. 2).",
+      "revised": "Accuracy was 92.5% on the test set (Fig. 2).",
+      "edits": [
+        {
+          "rule": "E08",
+          "type": "typography",
+          "from": "5 %",
+          "to": "5%",
+          "reason": "no space between number and percent sign"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C5",
+      "section": "Abstract",
+      "status": "applied",
+      "original": "These findings suggests that the approach is very effective.",
+      "revised": "These findings suggest that the approach is very effective.",
+      "edits": [
+        {
+          "rule": "E11",
+          "type": "grammar",
+          "from": "findings suggests",
+          "to": "findings suggest",
+          "reason": "subject-verb agreement"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C6",
+      "section": "Abstract",
+      "status": "applied",
+      "original": "A hour was needed for training.",
+      "revised": "An hour was needed for training.",
+      "edits": [
+        {
+          "rule": "E34",
+          "type": "grammar",
+          "from": "A hour",
+          "to": "An hour",
+          "reason": "use 'an' before a silent h"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C7",
+      "section": "Abstract",
+      "status": "applied",
+      "original": "We use multi head attention in the encoder.",
+      "revised": "We use multi-head attention in the encoder.",
+      "edits": [
+        {
+          "rule": "T01",
+          "type": "terminology",
+          "from": "multi head attention",
+          "to": "multi-head attention",
+          "reason": "glossary: keep one canonical form"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C8",
+      "section": "Methods",
+      "status": "applied",
+      "original": "We use multi head attention and a CNN encoder.",
+      "revised": "We use multi-head attention and a CNN encoder.",
+      "edits": [
+        {
+          "rule": "T01",
+          "type": "terminology",
+          "from": "multi head attention",
+          "to": "multi-head attention",
+          "reason": "glossary: keep one canonical form"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C9",
+      "section": "Methods",
+      "status": "applied",
+      "original": "The CNN model was trained with 5mL batches.",
+      "revised": "The CNN model was trained with 5 mL batches.",
+      "edits": [
+        {
+          "rule": "E09",
+          "type": "typography",
+          "from": "5mL",
+          "to": "5 mL",
+          "reason": "space between number and unit"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    },
+    {
+      "id": "C10",
+      "section": "Methods",
+      "status": "applied",
+      "original": "Our results indicates that the method may reduce the error rate by 15% [12, 13].",
+      "revised": "Our results indicate that the method may reduce the error rate by 15% [12, 13].",
+      "edits": [
+        {
+          "rule": "E11",
+          "type": "grammar",
+          "from": "results indicates",
+          "to": "results indicate",
+          "reason": "subject-verb agreement"
+        }
+      ],
+      "violations": [],
+      "reason": ""
+    }
+  ],
+  "change_files": {
+    "json": "changes.json",
+    "csv": "changes.csv"
+  },
+  "sentence_ledger_path": "sentence_ledger.json",
+  "sentence_ledger": [
+    {
+      "id": "S1",
+      "section": "Abstract",
+      "status": "unchanged",
+      "change_id": null,
+      "original": "# Abstract",
+      "revised": "# Abstract",
+      "candidate": null,
+      "edit_types": [],
+      "rule_ids": [],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S2",
+      "section": "Abstract",
+      "status": "applied",
+      "change_id": "C1",
+      "original": "The results shows that the proposed method significantly improve the accuracy on the benchmark [12].",
+      "revised": "The results show that the proposed method significantly improves the accuracy on the benchmark [12].",
+      "candidate": null,
+      "edit_types": [
+        "grammar"
+      ],
+      "rule_ids": [
+        "E11",
+        "E32"
+      ],
+      "violations": [],
+      "flags": [
+        "F05"
+      ]
+    },
+    {
+      "id": "S3",
+      "section": "Abstract",
+      "status": "applied",
+      "change_id": "C2",
+      "original": "We utilize a large number of samples in order to evaluate the model.",
+      "revised": "We use many samples to evaluate the model.",
+      "candidate": null,
+      "edit_types": [
+        "register",
+        "wordiness"
+      ],
+      "rule_ids": [
+        "E21",
+        "E23",
+        "E25"
+      ],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S4",
+      "section": "Abstract",
+      "status": "applied",
+      "change_id": "C3",
+      "original": "The model was trained on 1,000 images for 20 epoch at a learning rate of 0.001.",
+      "revised": "The model was trained on 1,000 images for 20 epochs at a learning rate of 0.001.",
+      "candidate": null,
+      "edit_types": [
+        "grammar"
+      ],
+      "rule_ids": [
+        "E33"
+      ],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S5",
+      "section": "Abstract",
+      "status": "applied",
+      "change_id": "C4",
+      "original": "Accuracy was 92.5 % on the test set (Fig. 2).",
+      "revised": "Accuracy was 92.5% on the test set (Fig. 2).",
+      "candidate": null,
+      "edit_types": [
+        "typography"
+      ],
+      "rule_ids": [
+        "E08"
+      ],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S6",
+      "section": "Abstract",
+      "status": "applied",
+      "change_id": "C5",
+      "original": "These findings suggests that the approach is very effective.",
+      "revised": "These findings suggest that the approach is very effective.",
+      "candidate": null,
+      "edit_types": [
+        "grammar"
+      ],
+      "rule_ids": [
+        "E11"
+      ],
+      "violations": [],
+      "flags": [
+        "F06"
+      ]
+    },
+    {
+      "id": "S7",
+      "section": "Abstract",
+      "status": "applied",
+      "change_id": "C6",
+      "original": "A hour was needed for training.",
+      "revised": "An hour was needed for training.",
+      "candidate": null,
+      "edit_types": [
+        "grammar"
+      ],
+      "rule_ids": [
+        "E34"
+      ],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S8",
+      "section": "Abstract",
+      "status": "applied",
+      "change_id": "C7",
+      "original": "We use multi head attention in the encoder.",
+      "revised": "We use multi-head attention in the encoder.",
+      "candidate": null,
+      "edit_types": [
+        "terminology"
+      ],
+      "rule_ids": [
+        "T01"
+      ],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S9",
+      "section": "Methods",
+      "status": "unchanged",
+      "change_id": null,
+      "original": "# Methods",
+      "revised": "# Methods",
+      "candidate": null,
+      "edit_types": [],
+      "rule_ids": [],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S10",
+      "section": "Methods",
+      "status": "applied",
+      "change_id": "C8",
+      "original": "We use multi head attention and a CNN encoder.",
+      "revised": "We use multi-head attention and a CNN encoder.",
+      "candidate": null,
+      "edit_types": [
+        "terminology"
+      ],
+      "rule_ids": [
+        "T01"
+      ],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S11",
+      "section": "Methods",
+      "status": "applied",
+      "change_id": "C9",
+      "original": "The CNN model was trained with 5mL batches.",
+      "revised": "The CNN model was trained with 5 mL batches.",
+      "candidate": null,
+      "edit_types": [
+        "typography"
+      ],
+      "rule_ids": [
+        "E09"
+      ],
+      "violations": [],
+      "flags": []
+    },
+    {
+      "id": "S12",
+      "section": "Methods",
+      "status": "applied",
+      "change_id": "C10",
+      "original": "Our results indicates that the method may reduce the error rate by 15% [12, 13].",
+      "revised": "Our results indicate that the method may reduce the error rate by 15% [12, 13].",
+      "candidate": null,
+      "edit_types": [
+        "grammar"
+      ],
+      "rule_ids": [
+        "E11"
+      ],
+      "violations": [],
+      "flags": []
+    }
+  ],
+  "source_map_path": "source_map.json",
+  "evidence": [
+    {
+      "kind": "citation",
+      "token": "[12]",
+      "count": 1,
+      "sentence": "S2",
+      "section": "Abstract",
+      "source": "manuscript.md",
+      "change_id": "C1",
+      "status": "preserved"
+    },
+    {
+      "kind": "number",
+      "token": "1,000",
+      "count": 1,
+      "sentence": "S4",
+      "section": "Abstract",
+      "source": "manuscript.md",
+      "change_id": "C3",
+      "status": "preserved"
+    },
+    {
+      "kind": "number",
+      "token": "20",
+      "count": 1,
+      "sentence": "S4",
+      "section": "Abstract",
+      "source": "manuscript.md",
+      "change_id": "C3",
+      "status": "preserved"
+    },
+    {
+      "kind": "number",
+      "token": "0.001",
+      "count": 1,
+      "sentence": "S4",
+      "section": "Abstract",
+      "source": "manuscript.md",
+      "change_id": "C3",
+      "status": "preserved"
+    },
+    {
+      "kind": "number",
+      "token": "92.5",
+      "count": 1,
+      "sentence": "S5",
+      "section": "Abstract",
+      "source": "manuscript.md",
+      "change_id": "C4",
+      "status": "preserved"
+    },
+    {
+      "kind": "reference",
+      "token": "fig:2",
+      "count": 1,
+      "sentence": "S5",
+      "section": "Abstract",
+      "source": "manuscript.md",
+      "change_id": "C4",
+      "status": "preserved"
+    },
+    {
+      "kind": "number",
+      "token": "5",
+      "count": 1,
+      "sentence": "S11",
+      "section": "Methods",
+      "source": "manuscript.md",
+      "change_id": "C9",
+      "status": "preserved"
+    },
+    {
+      "kind": "number",
+      "token": "15",
+      "count": 1,
+      "sentence": "S12",
+      "section": "Methods",
+      "source": "manuscript.md",
+      "change_id": "C10",
+      "status": "preserved"
+    },
+    {
+      "kind": "citation",
+      "token": "[12,13]",
+      "count": 1,
+      "sentence": "S12",
+      "section": "Methods",
+      "source": "manuscript.md",
+      "change_id": "C10",
+      "status": "preserved"
+    }
+  ],
+  "proposal_file": "",
+  "glossary": {
+    "terms": [
+      {
+        "source": "multi head attention",
+        "target": "multi-head attention",
+        "count": 2,
+        "status": "applied",
+        "origin": "glossary",
+        "applied_occurrences": 2
+      }
+    ],
+    "conflicts": [],
+    "acronyms": [],
+    "summary": {
+      "planned": 0,
+      "applied": 1,
+      "not_found": 0,
+      "conflicts": 0,
+      "acronyms_defined": 0,
+      "acronyms_used_before_definition": 0
+    }
+  },
+  "glossary_path": "glossary.json",
+  "flags": [
+    {
+      "sentence": "S2",
+      "section": "Abstract",
+      "id": "F05",
+      "type": "claim_flag",
+      "text": "significantly",
+      "reason": "check whether statistical significance is reported"
+    },
+    {
+      "sentence": "S6",
+      "section": "Abstract",
+      "id": "F06",
+      "type": "register_flag",
+      "text": "very",
+      "reason": "intensifier: check whether the strength is intended"
+    }
+  ],
+  "style_notes": [],
+  "qa": {
+    "numbers_preserved": true,
+    "citations_preserved": true,
+    "references_preserved": true,
+    "hedges_preserved": true,
+    "quantifiers_preserved": true,
+    "intensities_preserved": true,
+    "negation_preserved": true,
+    "global_violations": [],
+    "reverted_sentences": [],
+    "stability_second_pass_edits": 0
+  },
+  "qa_path": "qa_report.json",
+  "summary": {
+    "sentences": 12,
+    "ledger": 12,
+    "changed": 10,
+    "reverted": 0,
+    "unchanged": 2,
+    "checked": 10,
+    "edits": 13,
+    "by_type": {
+      "grammar": 6,
+      "wordiness": 2,
+      "register": 1,
+      "typography": 2,
+      "terminology": 2
+    },
+    "flags": 2,
+    "stability_second_pass_edits": 0,
+    "manual_proposals": 0,
+    "source_tokens": 9
+  },
+  "uncertainty": [
+    "2 处语气/断言需人工确认，未自动改写"
+  ],
+  "sources": [
+    {
+      "file": "glossary.txt"
+    },
+    {
+      "file": "manuscript.md"
+    }
+  ],
+  "formats": {
+    "polished": "polished.md",
+    "changes_json": "changes.json",
+    "changes_csv": "changes.csv",
+    "ledger": "sentence_ledger.json",
+    "source_map": "source_map.json",
+    "glossary": "glossary.json",
+    "qa": "qa_report.json",
+    "report": "polish_report.md"
+  },
+  "change_log": [
+    {
+      "step": "ingest",
+      "files": 2,
+      "sentences": 12
+    },
+    {
+      "step": "polish",
+      "changed": 10,
+      "edits": 13,
+      "manual_proposals": 0
+    },
+    {
+      "step": "audit",
+      "reverted": 0,
+      "violations": 0
+    }
+  ],
+  "contract_map": {
+    "fields": {
+      "polished_text": {
+        "from": "polished_text",
+        "how": "exact",
+        "description": "润色全文"
+      },
+      "changes": {
+        "from": "changes",
+        "how": "exact",
+        "description": "修改清单"
+      },
+      "glossary": {
+        "from": "glossary",
+        "how": "exact",
+        "description": "术语表"
+      },
+      "qa": {
+        "from": "qa",
+        "how": "exact",
+        "description": "校验"
+      },
+      "uncertainty": {
+        "from": "uncertainty",
+        "how": "exact",
+        "description": "不确定"
+      },
+      "status": {
+        "from": "status",
+        "how": "exact",
+        "description": "状态"
+      }
+    },
+    "coverage": 1.0,
+    "declared": 6,
+    "filled": 6
+  }
+}

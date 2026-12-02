@@ -1,0 +1,22 @@
+{
+  "terms": [
+    {
+      "source": "multi head attention",
+      "target": "multi-head attention",
+      "count": 2,
+      "status": "applied",
+      "origin": "glossary",
+      "applied_occurrences": 2
+    }
+  ],
+  "conflicts": [],
+  "acronyms": [],
+  "summary": {
+    "planned": 0,
+    "applied": 1,
+    "not_found": 0,
+    "conflicts": 0,
+    "acronyms_defined": 0,
+    "acronyms_used_before_definition": 0
+  }
+}
