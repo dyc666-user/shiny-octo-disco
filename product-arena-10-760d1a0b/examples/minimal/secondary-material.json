@@ -1,0 +1,26 @@
+{
+ "source_id": "secondary",
+ "title": "EchoBlock Revisited: Behaviour under Label Noise (SYNTHETIC EXAMPLE)",
+ "paragraphs": [
+  {
+   "id": "p0001",
+   "section": "Abstract",
+   "text": "We revisit EchoBlock under label noise. On TinyVision-10 with 20% label noise, EchoBlock reaches only 71.4% accuracy, below PlainNet at 74.0%."
+  },
+  {
+   "id": "p0002",
+   "section": "Introduction",
+   "text": "EchoBlock was introduced for small vision models. Delta, a new augmentation method, stabilizes training under noise."
+  },
+  {
+   "id": "p0003",
+   "section": "Method",
+   "text": "We use the same depthwise convolutions as EchoBlock and add Delta augmentation before the squeeze gate."
+  },
+  {
+   "id": "p0004",
+   "section": "Results",
+   "text": "Under 20% label noise, EchoBlock does not outperform PlainNet, which contradicts the original ranking reported on clean data."
+  }
+ ]
+}

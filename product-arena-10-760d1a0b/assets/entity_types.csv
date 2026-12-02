@@ -1,0 +1,10 @@
+type,description,examples
+paper,论文/文档实体（一篇具体论文或报告）,the EchoNet paper
+researcher,研究者/团队（作者自述或转述的他人）,Vaswani et al.
+material,材料/样品/化学体系（共享材料术语不等于同一样品）,BaTiO3; LiFePO4; perovskite film
+method,方法/模型/算法/流程/架构,ResNet; attention; SOLID; fine-tuning
+task,科研任务/问题,image classification; machine translation
+metric,指标/度量,accuracy; top-5 error; BLEU; conductivity
+dataset,数据集/语料/基准/数据库,ImageNet; WMT14; Materials Project
+conclusion,结论/发现/论断（可带数值与条件）,deeper nets degrade
+other,以上类型无法覆盖且确有证据的对象,

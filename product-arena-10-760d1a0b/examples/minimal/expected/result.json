@@ -1,0 +1,1786 @@
+{
+  "case_id": "example-synthetic-kg",
+  "status": "success",
+  "task": "SYNTHETIC EXAMPLE (not an official case). Build an evidence-bound knowledge graph from the two papers and answer the questions with evidence.",
+  "graph": {
+    "nodes": 21,
+    "edges": 15,
+    "by_type": {
+      "paper": 3,
+      "researcher": 0,
+      "material": 0,
+      "method": 10,
+      "task": 1,
+      "metric": 1,
+      "dataset": 2,
+      "conclusion": 2,
+      "other": 2
+    },
+    "cross_source_nodes": 3,
+    "merges": 8,
+    "non_merges": 3,
+    "conflicts": 2,
+    "graph_json": "graph.json",
+    "nodes_csv": "nodes.csv",
+    "edges_csv": "edges.csv"
+  },
+  "nodes": [
+    {
+      "id": "N0001",
+      "name": "EchoBlock",
+      "canon": "echoblock",
+      "type": "method",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "We propose EchoBlock, a residual module for small vision models.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "We revisit EchoBlock under label noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "We propose EchoBlock, a residual module for small vision models.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "We revisit EchoBlock under label noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0002",
+      "name": "TinyVision-10",
+      "canon": "tinyvision 10",
+      "type": "dataset",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "On the synthetic TinyVision-10 dataset",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "On TinyVision-10 with 20% label noise",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "On the synthetic TinyVision-10 dataset, EchoBlock reaches 88.1% accuracy, 2.3 points above PlainNet.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "On TinyVision-10 with 20% label noise, EchoBlock reaches only 71.4% accuracy, below PlainNet at 74.0%.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0003",
+      "name": "PlainNet",
+      "canon": "plainnet",
+      "type": "method",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "2.3 points above PlainNet",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "below PlainNet at 74.0%",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "On the synthetic TinyVision-10 dataset, EchoBlock reaches 88.1% accuracy, 2.3 points above PlainNet.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "On TinyVision-10 with 20% label noise, EchoBlock reaches only 71.4% accuracy, below PlainNet at 74.0%.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0004",
+      "name": "accuracy",
+      "canon": "accuracy",
+      "type": "metric",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "EchoBlock reaches 88.1% accuracy",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        },
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "On the synthetic TinyVision-10 dataset, EchoBlock reaches 88.1% accuracy, 2.3 points above PlainNet.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0005",
+      "name": "ResNet",
+      "canon": "resnet",
+      "type": "method",
+      "aliases": [
+        "Residual Network"
+      ],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0002",
+          "quote": "Residual learning, popularized by the Residual Network (ResNet), eases optimization",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Introduction"
+        },
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0002",
+          "quote": "Residual learning, popularized by the Residual Network (ResNet), eases optimization.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Introduction"
+        },
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0002",
+          "quote": "Residual learning, popularized by the Residual Network (ResNet), eases optimization.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Introduction"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0002"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0006",
+      "name": "residual connections",
+      "canon": "residual connection",
+      "type": "method",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0002",
+          "quote": "builds on residual connections",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Introduction"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0002"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0007",
+      "name": "depthwise convolutions",
+      "canon": "depthwise convolution",
+      "type": "method",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003",
+          "quote": "EchoBlock uses depthwise convolutions",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Method"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0008",
+      "name": "Adam optimizer",
+      "canon": "adam optimizer",
+      "type": "method",
+      "aliases": [
+        "Adam"
+      ],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003",
+          "quote": "Training uses the Adam optimizer",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Method"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0009",
+      "name": "Delta",
+      "canon": "delta",
+      "type": "dataset",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0004",
+          "quote": "We also evaluate on the Delta dataset",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Results"
+        },
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0004",
+          "quote": "We also evaluate on the Delta dataset, where both models stay below 60%.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Results"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0004"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0010",
+      "name": "Delta",
+      "canon": "delta",
+      "type": "method",
+      "aliases": [
+        "Delta augmentation"
+      ],
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002",
+          "quote": "Delta, a new augmentation method, stabilizes training under noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Introduction"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0011",
+      "name": "label noise",
+      "canon": "label noise",
+      "type": "task",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "We revisit EchoBlock under label noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0012",
+      "name": "EchoBlock ranks above PlainNet on clean data",
+      "canon": "echoblock ranks above plainnet on clean data",
+      "type": "conclusion",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0004",
+          "quote": "EchoBlock improves accuracy on TinyVision-10, reaching 88.1% versus 85.8% on the clean test split",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Results"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0004"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0013",
+      "name": "EchoBlock: A Residual Module for Small Vision Models",
+      "canon": "echoblock a residual module for small vision model",
+      "type": "paper",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "We propose EchoBlock, a residual module for small vision models.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0014",
+      "name": "training stability under noise",
+      "canon": "training stability under noise",
+      "type": "conclusion",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002",
+          "quote": "stabilizes training under noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Introduction"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002"
+        }
+      ],
+      "note": "",
+      "origin": "agent"
+    },
+    {
+      "id": "N0015",
+      "name": "Delta",
+      "canon": "delta",
+      "type": "method",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002",
+          "quote": "Delta, a new augmentation method, stabilizes training under noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Introduction"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0003",
+          "quote": "We use the same depthwise convolutions as EchoBlock and add Delta augmentation before the squeeze gate.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Method"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002"
+        },
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0003"
+        }
+      ],
+      "note": "",
+      "origin": "auto"
+    },
+    {
+      "id": "N0016",
+      "name": "new augmentation",
+      "canon": "new augmentation",
+      "type": "method",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002",
+          "quote": "Delta, a new augmentation method, stabilizes training under noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Introduction"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002"
+        }
+      ],
+      "note": "",
+      "origin": "auto"
+    },
+    {
+      "id": "N0017",
+      "name": "Adam",
+      "canon": "adam",
+      "type": "method",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003",
+          "quote": "Training uses the Adam optimizer with a learning rate of 0.001.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Method"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003"
+        }
+      ],
+      "note": "",
+      "origin": "auto"
+    },
+    {
+      "id": "N0018",
+      "name": "uses depthwise convolutions",
+      "canon": "uses depthwise convolution",
+      "type": "other",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003",
+          "quote": "EchoBlock uses depthwise convolutions and a squeeze gate.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Method"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003"
+        }
+      ],
+      "note": "",
+      "origin": "auto"
+    },
+    {
+      "id": "N0019",
+      "name": "same depthwise convolutions",
+      "canon": "same depthwise convolution",
+      "type": "other",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0003",
+          "quote": "We use the same depthwise convolutions as EchoBlock and add Delta augmentation before the squeeze gate.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Method"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0003"
+        }
+      ],
+      "note": "",
+      "origin": "auto"
+    },
+    {
+      "id": "N0020",
+      "name": "EchoBlock: A Residual Module for Small Vision Models (SYNTHETIC EXAMPLE)",
+      "canon": "echoblock a residual module for small vision models synthetic example",
+      "type": "paper",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "We propose EchoBlock, a residual module for small vision models.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001"
+        }
+      ],
+      "note": "",
+      "origin": "auto"
+    },
+    {
+      "id": "N0021",
+      "name": "EchoBlock Revisited: Behaviour under Label Noise (SYNTHETIC EXAMPLE)",
+      "canon": "echoblock revisited behaviour under label noise synthetic example",
+      "type": "paper",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "We revisit EchoBlock under label noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001"
+        }
+      ],
+      "note": "",
+      "origin": "auto"
+    }
+  ],
+  "edges": [
+    {
+      "id": "R0001",
+      "subject": "N0013",
+      "subject_name": "EchoBlock: A Residual Module for Small Vision Models",
+      "relation": "PROPOSES",
+      "object": "N0001",
+      "object_name": "EchoBlock",
+      "direction": "subject->object",
+      "value": "",
+      "condition": "",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "We propose EchoBlock",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "self",
+      "support": "direct",
+      "origin": "agent"
+    },
+    {
+      "id": "R0002",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "ACHIEVES",
+      "object": "N0004",
+      "object_name": "accuracy",
+      "direction": "subject->object",
+      "value": "88.1%",
+      "condition": "TinyVision-10 clean test split",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "EchoBlock reaches 88.1% accuracy",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "unknown",
+      "support": "direct",
+      "origin": "agent",
+      "conflict_group": "CF001"
+    },
+    {
+      "id": "R0003",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "OUTPERFORMS",
+      "object": "N0003",
+      "object_name": "PlainNet",
+      "direction": "subject->object",
+      "value": "88.1% versus 85.8%",
+      "condition": "TinyVision-10 clean test split",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0004",
+          "quote": "EchoBlock improves accuracy on TinyVision-10, reaching 88.1% versus 85.8% on the clean test split",
+          "verified": true,
+          "match": "exact",
+          "support": "indirect",
+          "attribution": "unknown",
+          "section": "Results"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "unknown",
+      "support": "indirect",
+      "origin": "agent"
+    },
+    {
+      "id": "R0004",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "BASED_ON",
+      "object": "N0006",
+      "object_name": "residual connections",
+      "direction": "subject->object",
+      "value": "",
+      "condition": "shares no weights with ResNet",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0002",
+          "quote": "Our EchoBlock builds on residual connections but shares no weights with ResNet",
+          "verified": true,
+          "match": "exact",
+          "support": "indirect",
+          "attribution": "self",
+          "section": "Introduction"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "self",
+      "support": "indirect",
+      "origin": "agent"
+    },
+    {
+      "id": "R0005",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "USES",
+      "object": "N0007",
+      "object_name": "depthwise convolutions",
+      "direction": "subject->object",
+      "value": "",
+      "condition": "",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003",
+          "quote": "EchoBlock uses depthwise convolutions",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Method"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "unknown",
+      "support": "direct",
+      "origin": "agent"
+    },
+    {
+      "id": "R0006",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "USES",
+      "object": "N0008",
+      "object_name": "Adam optimizer",
+      "direction": "subject->object",
+      "value": "learning rate 0.001",
+      "condition": "training",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0003",
+          "quote": "Training uses the Adam optimizer with a learning rate of 0.001",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Method"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "unknown",
+      "support": "direct",
+      "origin": "agent"
+    },
+    {
+      "id": "R0007",
+      "subject": "N0003",
+      "subject_name": "PlainNet",
+      "relation": "ACHIEVES",
+      "object": "N0004",
+      "object_name": "accuracy",
+      "direction": "subject->object",
+      "value": "86.2%",
+      "condition": "TinyVision-10, as reported by prior work",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0005",
+          "quote": "Prior work [3] reported that PlainNet achieves 86.2% on TinyVision-10",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "reported",
+          "section": "Results"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "reported",
+      "support": "direct",
+      "origin": "agent",
+      "conflict_group": "CF002"
+    },
+    {
+      "id": "R0008",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "ACHIEVES",
+      "object": "N0004",
+      "object_name": "accuracy",
+      "direction": "subject->object",
+      "value": "71.4%",
+      "condition": "TinyVision-10 with 20% label noise",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "EchoBlock reaches only 71.4% accuracy",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        "secondary"
+      ],
+      "attribution": "unknown",
+      "support": "direct",
+      "origin": "agent",
+      "conflict_group": "CF001"
+    },
+    {
+      "id": "R0009",
+      "subject": "N0003",
+      "subject_name": "PlainNet",
+      "relation": "ACHIEVES",
+      "object": "N0004",
+      "object_name": "accuracy",
+      "direction": "subject->object",
+      "value": "74.0%",
+      "condition": "TinyVision-10 with 20% label noise",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0001",
+          "quote": "below PlainNet at 74.0%",
+          "verified": true,
+          "match": "exact",
+          "support": "indirect",
+          "attribution": "unknown",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        "secondary"
+      ],
+      "attribution": "unknown",
+      "support": "indirect",
+      "origin": "agent",
+      "conflict_group": "CF002"
+    },
+    {
+      "id": "R0010",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "CONTRADICTS",
+      "object": "N0012",
+      "object_name": "EchoBlock ranks above PlainNet on clean data",
+      "direction": "subject->object",
+      "value": "",
+      "condition": "under 20% label noise",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0004",
+          "quote": "EchoBlock does not outperform PlainNet, which contradicts the original ranking reported on clean data",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Results"
+        }
+      ],
+      "sources": [
+        "secondary"
+      ],
+      "attribution": "unknown",
+      "support": "direct",
+      "origin": "agent"
+    },
+    {
+      "id": "R0011",
+      "subject": "N0010",
+      "subject_name": "Delta",
+      "relation": "SUPPORTS",
+      "object": "N0014",
+      "object_name": "training stability under noise",
+      "direction": "subject->object",
+      "value": "",
+      "condition": "augmentation before the squeeze gate",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "secondary",
+          "paragraph_id": "p0002",
+          "quote": "Delta, a new augmentation method, stabilizes training under noise.",
+          "verified": true,
+          "match": "exact",
+          "support": "indirect",
+          "attribution": "unknown",
+          "section": "Introduction"
+        }
+      ],
+      "sources": [
+        "secondary"
+      ],
+      "attribution": "unknown",
+      "support": "indirect",
+      "origin": "agent"
+    },
+    {
+      "id": "R0012",
+      "subject": "N0020",
+      "subject_name": "EchoBlock: A Residual Module for Small Vision Models (SYNTHETIC EXAMPLE)",
+      "relation": "PROPOSES",
+      "object": "N0001",
+      "object_name": "EchoBlock",
+      "direction": "subject->object",
+      "value": "",
+      "condition": "",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0001",
+          "quote": "We propose EchoBlock, a residual module for small vision models.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Abstract"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "self",
+      "support": "direct",
+      "origin": "auto"
+    },
+    {
+      "id": "R0013",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "IMPROVES",
+      "object": "N0004",
+      "object_name": "accuracy",
+      "direction": "subject->object",
+      "value": "88.1%",
+      "condition": "on TinyVision-10",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0004",
+          "quote": "Compared with PlainNet, EchoBlock improves accuracy on TinyVision-10, reaching 88.1% versus 85.8% on the clean test split.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "unknown",
+          "section": "Results"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "unknown",
+      "support": "direct",
+      "origin": "auto"
+    },
+    {
+      "id": "R0014",
+      "subject": "N0001",
+      "subject_name": "EchoBlock",
+      "relation": "EVALUATES_ON",
+      "object": "N0009",
+      "object_name": "Delta",
+      "direction": "subject->object",
+      "value": "60%",
+      "condition": "",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0004",
+          "quote": "We also evaluate on the Delta dataset, where both models stay below 60%.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Results"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "self",
+      "support": "direct",
+      "origin": "auto"
+    },
+    {
+      "id": "R0015",
+      "subject": "N0003",
+      "subject_name": "PlainNet",
+      "relation": "ACHIEVES",
+      "object": "N0002",
+      "object_name": "TinyVision-10",
+      "direction": "subject->object",
+      "value": "86.2%",
+      "condition": "on TinyVision-10",
+      "qualifier": "",
+      "evidence": [
+        {
+          "source_id": "primary",
+          "paragraph_id": "p0005",
+          "quote": "Prior work [3] reported that PlainNet achieves 86.2% on TinyVision-10, which is close to our measurement.",
+          "verified": true,
+          "match": "exact",
+          "support": "direct",
+          "attribution": "self",
+          "section": "Results"
+        }
+      ],
+      "sources": [
+        "primary"
+      ],
+      "attribution": "self",
+      "support": "direct",
+      "origin": "auto"
+    }
+  ],
+  "queries": [
+    {
+      "label": "case: EchoBlock 在 TinyVision-10 上达到多少准确率？",
+      "origin": "case",
+      "result": {
+        "determined": true,
+        "query": {
+          "text": "EchoBlock 在 TinyVision-10 上达到多少准确率？"
+        },
+        "matched_entities": [
+          {
+            "id": "N0002",
+            "name": "TinyVision-10",
+            "type": "dataset"
+          },
+          {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          }
+        ],
+        "relation_guess": "ACHIEVES",
+        "aggregate": null,
+        "edges": [
+          {
+            "edge": "R0002",
+            "subject": {
+              "id": "N0001",
+              "name": "EchoBlock",
+              "type": "method"
+            },
+            "relation": "ACHIEVES",
+            "object": {
+              "id": "N0004",
+              "name": "accuracy",
+              "type": "metric"
+            },
+            "value": "88.1%",
+            "condition": "TinyVision-10 clean test split",
+            "attribution": "unknown",
+            "support": "direct",
+            "conflict_group": "CF001",
+            "evidence": [
+              {
+                "source_id": "primary",
+                "paragraph_id": "p0001",
+                "quote": "EchoBlock reaches 88.1% accuracy",
+                "verified": true,
+                "section": "Abstract"
+              }
+            ]
+          },
+          {
+            "edge": "R0008",
+            "subject": {
+              "id": "N0001",
+              "name": "EchoBlock",
+              "type": "method"
+            },
+            "relation": "ACHIEVES",
+            "object": {
+              "id": "N0004",
+              "name": "accuracy",
+              "type": "metric"
+            },
+            "value": "71.4%",
+            "condition": "TinyVision-10 with 20% label noise",
+            "attribution": "unknown",
+            "support": "direct",
+            "conflict_group": "CF001",
+            "evidence": [
+              {
+                "source_id": "secondary",
+                "paragraph_id": "p0001",
+                "quote": "EchoBlock reaches only 71.4% accuracy",
+                "verified": true,
+                "section": "Abstract"
+              }
+            ]
+          },
+          {
+            "edge": "R0015",
+            "subject": {
+              "id": "N0003",
+              "name": "PlainNet",
+              "type": "method"
+            },
+            "relation": "ACHIEVES",
+            "object": {
+              "id": "N0002",
+              "name": "TinyVision-10",
+              "type": "dataset"
+            },
+            "value": "86.2%",
+            "condition": "on TinyVision-10",
+            "attribution": "self",
+            "support": "direct",
+            "conflict_group": null,
+            "evidence": [
+              {
+                "source_id": "primary",
+                "paragraph_id": "p0005",
+                "quote": "Prior work [3] reported that PlainNet achieves 86.2% on TinyVision-10, which is close to our measurement.",
+                "verified": true,
+                "section": "Results"
+              }
+            ]
+          }
+        ],
+        "subgraph_nodes": [
+          {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          {
+            "id": "N0002",
+            "name": "TinyVision-10",
+            "type": "dataset"
+          },
+          {
+            "id": "N0003",
+            "name": "PlainNet",
+            "type": "method"
+          },
+          {
+            "id": "N0004",
+            "name": "accuracy",
+            "type": "metric"
+          }
+        ],
+        "edge_count": 3
+      }
+    },
+    {
+      "label": "case: EchoBlock 是否优于 PlainNet？",
+      "origin": "case",
+      "result": {
+        "determined": true,
+        "query": {
+          "text": "EchoBlock 是否优于 PlainNet？"
+        },
+        "matched_entities": [
+          {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          {
+            "id": "N0003",
+            "name": "PlainNet",
+            "type": "method"
+          }
+        ],
+        "relation_guess": "OUTPERFORMS",
+        "aggregate": null,
+        "edges": [
+          {
+            "edge": "R0003",
+            "subject": {
+              "id": "N0001",
+              "name": "EchoBlock",
+              "type": "method"
+            },
+            "relation": "OUTPERFORMS",
+            "object": {
+              "id": "N0003",
+              "name": "PlainNet",
+              "type": "method"
+            },
+            "value": "88.1% versus 85.8%",
+            "condition": "TinyVision-10 clean test split",
+            "attribution": "unknown",
+            "support": "indirect",
+            "conflict_group": null,
+            "evidence": [
+              {
+                "source_id": "primary",
+                "paragraph_id": "p0004",
+                "quote": "EchoBlock improves accuracy on TinyVision-10, reaching 88.1% versus 85.8% on the clean test split",
+                "verified": true,
+                "section": "Results"
+              }
+            ]
+          }
+        ],
+        "subgraph_nodes": [
+          {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          {
+            "id": "N0003",
+            "name": "PlainNet",
+            "type": "method"
+          }
+        ],
+        "edge_count": 1
+      }
+    },
+    {
+      "label": "case: EchoBlock 使用了哪些技术或组件？",
+      "origin": "case",
+      "result": {
+        "determined": true,
+        "query": {
+          "text": "EchoBlock 使用了哪些技术或组件？"
+        },
+        "matched_entities": [
+          {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          }
+        ],
+        "relation_guess": "USES",
+        "aggregate": null,
+        "edges": [
+          {
+            "edge": "R0005",
+            "subject": {
+              "id": "N0001",
+              "name": "EchoBlock",
+              "type": "method"
+            },
+            "relation": "USES",
+            "object": {
+              "id": "N0007",
+              "name": "depthwise convolutions",
+              "type": "method"
+            },
+            "value": "",
+            "condition": "",
+            "attribution": "unknown",
+            "support": "direct",
+            "conflict_group": null,
+            "evidence": [
+              {
+                "source_id": "primary",
+                "paragraph_id": "p0003",
+                "quote": "EchoBlock uses depthwise convolutions",
+                "verified": true,
+                "section": "Method"
+              }
+            ]
+          },
+          {
+            "edge": "R0006",
+            "subject": {
+              "id": "N0001",
+              "name": "EchoBlock",
+              "type": "method"
+            },
+            "relation": "USES",
+            "object": {
+              "id": "N0008",
+              "name": "Adam optimizer",
+              "type": "method"
+            },
+            "value": "learning rate 0.001",
+            "condition": "training",
+            "attribution": "unknown",
+            "support": "direct",
+            "conflict_group": null,
+            "evidence": [
+              {
+                "source_id": "primary",
+                "paragraph_id": "p0003",
+                "quote": "Training uses the Adam optimizer with a learning rate of 0.001",
+                "verified": true,
+                "section": "Method"
+              }
+            ]
+          }
+        ],
+        "subgraph_nodes": [
+          {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          {
+            "id": "N0007",
+            "name": "depthwise convolutions",
+            "type": "method"
+          },
+          {
+            "id": "N0008",
+            "name": "Adam optimizer",
+            "type": "method"
+          }
+        ],
+        "edge_count": 2
+      }
+    }
+  ],
+  "merge_log": [
+    {
+      "action": "auto_merge",
+      "into": "N0001",
+      "merged_name": "EchoBlock",
+      "reason": "normalized name match",
+      "origin": "agent"
+    },
+    {
+      "action": "auto_merge",
+      "into": "N0001",
+      "merged_name": "EchoBlock",
+      "reason": "normalized name match",
+      "origin": "auto"
+    },
+    {
+      "action": "auto_merge",
+      "into": "N0003",
+      "merged_name": "PlainNet",
+      "reason": "normalized name match",
+      "origin": "auto"
+    },
+    {
+      "action": "auto_merge",
+      "into": "N0002",
+      "merged_name": "TinyVision-10",
+      "reason": "normalized name match",
+      "origin": "auto"
+    },
+    {
+      "action": "auto_merge",
+      "into": "N0009",
+      "merged_name": "Delta",
+      "reason": "normalized name match",
+      "origin": "auto"
+    },
+    {
+      "action": "auto_merge",
+      "into": "N0005",
+      "merged_name": "Residual Network",
+      "reason": "acronym pair defined in corpus",
+      "origin": "auto"
+    },
+    {
+      "action": "auto_merge",
+      "into": "N0005",
+      "merged_name": "ResNet",
+      "reason": "normalized name match",
+      "origin": "auto"
+    },
+    {
+      "action": "auto_merge",
+      "into": "N0004",
+      "merged_name": "accuracy",
+      "reason": "normalized name match",
+      "origin": "auto"
+    }
+  ],
+  "non_merges": [
+    {
+      "a": "N0009",
+      "b": "N0010",
+      "name": "Delta",
+      "reason": "same normalized name, different types (dataset vs method)",
+      "origin": "agent"
+    },
+    {
+      "a": "Delta (dataset, primary)",
+      "b": "Delta (augmentation method, secondary)",
+      "reason": "同名异物：primary 中 Delta 是评测数据集，secondary 中 Delta 是数据增强方法，类型与所指均不同",
+      "origin": "agent"
+    },
+    {
+      "a": "N0009",
+      "b": "N0015",
+      "name": "Delta",
+      "reason": "same normalized name, different types (dataset vs method)",
+      "origin": "auto"
+    }
+  ],
+  "conflicts": [
+    {
+      "group": "CF001",
+      "subject": "EchoBlock",
+      "relation": "ACHIEVES",
+      "object": "accuracy",
+      "variants": [
+        {
+          "edge": "R0002",
+          "value": "88.1%",
+          "condition": "TinyVision-10 clean test split",
+          "sources": [
+            "primary"
+          ]
+        },
+        {
+          "edge": "R0008",
+          "value": "71.4%",
+          "condition": "TinyVision-10 with 20% label noise",
+          "sources": [
+            "secondary"
+          ]
+        }
+      ],
+      "resolution": "kept both; values from different papers are never fused"
+    },
+    {
+      "group": "CF002",
+      "subject": "PlainNet",
+      "relation": "ACHIEVES",
+      "object": "accuracy",
+      "variants": [
+        {
+          "edge": "R0007",
+          "value": "86.2%",
+          "condition": "TinyVision-10, as reported by prior work",
+          "sources": [
+            "primary"
+          ]
+        },
+        {
+          "edge": "R0009",
+          "value": "74.0%",
+          "condition": "TinyVision-10 with 20% label noise",
+          "sources": [
+            "secondary"
+          ]
+        }
+      ],
+      "resolution": "kept both; values from different papers are never fused"
+    }
+  ],
+  "qa": {
+    "evidence_total": 50,
+    "evidence_verified": 50,
+    "queries_executed": 3,
+    "queries_determined": 3,
+    "node_origins": {
+      "agent": 14,
+      "auto": 7
+    },
+    "edge_origins": {
+      "agent": 11,
+      "auto": 4
+    },
+    "paragraph_coverage": 1.0,
+    "paragraphs_cited": 9,
+    "paragraphs_total": 9,
+    "errors": 0,
+    "warnings": 0,
+    "issues": []
+  },
+  "verification": {
+    "evidence_total": 50,
+    "evidence_verified": 50,
+    "queries_executed": 3,
+    "errors": 0,
+    "warnings": 0
+  },
+  "sources": [
+    {
+      "source_id": "primary",
+      "file": "primary-material.json",
+      "sha256": "a768323a07badb8ac4682f42786acec3c85835dd7871db6de8784e6c1f611f9d",
+      "kind": "json",
+      "paragraphs": 5,
+      "doi": "10.0000/synthetic.echoblock.1",
+      "title": "EchoBlock: A Residual Module for Small Vision Models (SYNTHETIC EXAMPLE)",
+      "authors": [
+        "A. Example",
+        "B. Sample"
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "source_id": "secondary",
+      "file": "secondary-material.json",
+      "sha256": "7212b1d591e48be773f41268c3a240b6dabde5c512aa3c231c019a3743c879d3",
+      "kind": "json",
+      "paragraphs": 4,
+      "doi": "10.0000/synthetic.echoblock.2",
+      "title": "EchoBlock Revisited: Behaviour under Label Noise (SYNTHETIC EXAMPLE)",
+      "authors": [
+        "C. Demo",
+        "D. Trial"
+      ],
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "uncertainty": [],
+  "change_log": [
+    {
+      "step": "prepare",
+      "materials": 2,
+      "paragraphs": 9,
+      "per_source": {
+        "primary": 5,
+        "secondary": 4
+      },
+      "acronym_pairs": 1,
+      "position_kinds": [
+        "jats-paragraph"
+      ]
+    },
+    {
+      "step": "autodraft",
+      "auto_entities": 14,
+      "auto_relations": 7,
+      "candidate_pool": 11,
+      "by_relation": {
+        "ACHIEVES": 3,
+        "IMPROVES": 1,
+        "PROPOSES": 1,
+        "OUTPERFORMS": 1,
+        "EVALUATES_ON": 1
+      }
+    },
+    {
+      "step": "apply",
+      "edits": 45,
+      "applied": {
+        "entity": 29,
+        "relation": 15,
+        "merge": 0,
+        "no_merge": 1,
+        "skipped": 0,
+        "agent_ops": 27,
+        "auto_ops": 18,
+        "auto_dropped": 3
+      }
+    }
+  ],
+  "position_note": "位置为来源材料的段落 ID（JATS/材料 JSON）；PDF 回退路径标记为抽取页索引，不声称是印刷页码。",
+  "contract_map": {
+    "fields": {
+      "graph": {
+        "from": "graph",
+        "how": "exact",
+        "description": "图谱"
+      },
+      "nodes": {
+        "from": "nodes",
+        "how": "exact",
+        "description": "节点"
+      },
+      "edges": {
+        "from": "edges",
+        "how": "exact",
+        "description": "边"
+      },
+      "queries": {
+        "from": "queries",
+        "how": "exact",
+        "description": "查询"
+      },
+      "qa": {
+        "from": "answers",
+        "how": "exact",
+        "description": "质量检查"
+      },
+      "uncertainty": {
+        "from": "uncertainty",
+        "how": "exact",
+        "description": "不确定项"
+      },
+      "status": {
+        "from": "status",
+        "how": "exact",
+        "description": "状态"
+      }
+    },
+    "coverage": 1.0,
+    "declared": 7,
+    "filled": 7
+  }
+}

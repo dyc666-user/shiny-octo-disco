@@ -1,0 +1,31 @@
+{
+ "source_id": "primary",
+ "title": "EchoBlock: A Residual Module for Small Vision Models (SYNTHETIC EXAMPLE)",
+ "paragraphs": [
+  {
+   "id": "p0001",
+   "section": "Abstract",
+   "text": "We propose EchoBlock, a residual module for small vision models. On the synthetic TinyVision-10 dataset, EchoBlock reaches 88.1% accuracy, 2.3 points above PlainNet."
+  },
+  {
+   "id": "p0002",
+   "section": "Introduction",
+   "text": "Residual learning, popularized by the Residual Network (ResNet), eases optimization. Our EchoBlock builds on residual connections but shares no weights with ResNet."
+  },
+  {
+   "id": "p0003",
+   "section": "Method",
+   "text": "EchoBlock uses depthwise convolutions and a squeeze gate. Training uses the Adam optimizer with a learning rate of 0.001."
+  },
+  {
+   "id": "p0004",
+   "section": "Results",
+   "text": "Compared with PlainNet, EchoBlock improves accuracy on TinyVision-10, reaching 88.1% versus 85.8% on the clean test split. We also evaluate on the Delta dataset, where both models stay below 60%."
+  },
+  {
+   "id": "p0005",
+   "section": "Results",
+   "text": "Prior work [3] reported that PlainNet achieves 86.2% on TinyVision-10, which is close to our measurement."
+  }
+ ]
+}

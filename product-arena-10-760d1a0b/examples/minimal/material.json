@@ -1,0 +1,25 @@
+{
+ "materials": [
+  {
+   "source_id": "primary",
+   "file": "primary-material.json",
+   "paragraphs": [
+    "p0001",
+    "p0002",
+    "p0003",
+    "p0004",
+    "p0005"
+   ]
+  },
+  {
+   "source_id": "secondary",
+   "file": "secondary-material.json",
+   "paragraphs": [
+    "p0001",
+    "p0002",
+    "p0003",
+    "p0004"
+   ]
+  }
+ ]
+}

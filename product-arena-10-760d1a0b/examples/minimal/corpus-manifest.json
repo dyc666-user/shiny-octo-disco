@@ -1,0 +1,26 @@
+{
+ "sources": [
+  {
+   "source_id": "primary",
+   "doi": "10.0000/synthetic.echoblock.1",
+   "title": "EchoBlock: A Residual Module for Small Vision Models (SYNTHETIC EXAMPLE)",
+   "authors": [
+    "A. Example",
+    "B. Sample"
+   ],
+   "license": "CC-BY-4.0",
+   "file": "primary-material.json"
+  },
+  {
+   "source_id": "secondary",
+   "doi": "10.0000/synthetic.echoblock.2",
+   "title": "EchoBlock Revisited: Behaviour under Label Noise (SYNTHETIC EXAMPLE)",
+   "authors": [
+    "C. Demo",
+    "D. Trial"
+   ],
+   "license": "CC-BY-4.0",
+   "file": "secondary-material.json"
+  }
+ ]
+}

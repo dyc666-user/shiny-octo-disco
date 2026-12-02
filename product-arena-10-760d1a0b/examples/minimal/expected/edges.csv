@@ -1,0 +1,16 @@
+id,subject,relation,object,value,condition,attribution,support,conflict_group,evidence
+R0001,EchoBlock: A Residual Module for Small Vision Models,PROPOSES,EchoBlock,,,self,direct,,primary/p0001
+R0002,EchoBlock,ACHIEVES,accuracy,88.1%,TinyVision-10 clean test split,unknown,direct,CF001,primary/p0001
+R0003,EchoBlock,OUTPERFORMS,PlainNet,88.1% versus 85.8%,TinyVision-10 clean test split,unknown,indirect,,primary/p0004
+R0004,EchoBlock,BASED_ON,residual connections,,shares no weights with ResNet,self,indirect,,primary/p0002
+R0005,EchoBlock,USES,depthwise convolutions,,,unknown,direct,,primary/p0003
+R0006,EchoBlock,USES,Adam optimizer,learning rate 0.001,training,unknown,direct,,primary/p0003
+R0007,PlainNet,ACHIEVES,accuracy,86.2%,"TinyVision-10, as reported by prior work",reported,direct,CF002,primary/p0005
+R0008,EchoBlock,ACHIEVES,accuracy,71.4%,TinyVision-10 with 20% label noise,unknown,direct,CF001,secondary/p0001
+R0009,PlainNet,ACHIEVES,accuracy,74.0%,TinyVision-10 with 20% label noise,unknown,indirect,CF002,secondary/p0001
+R0010,EchoBlock,CONTRADICTS,EchoBlock ranks above PlainNet on clean data,,under 20% label noise,unknown,direct,,secondary/p0004
+R0011,Delta,SUPPORTS,training stability under noise,,augmentation before the squeeze gate,unknown,indirect,,secondary/p0002
+R0012,EchoBlock: A Residual Module for Small Vision Models (SYNTHETIC EXAMPLE),PROPOSES,EchoBlock,,,self,direct,,primary/p0001
+R0013,EchoBlock,IMPROVES,accuracy,88.1%,on TinyVision-10,unknown,direct,,primary/p0004
+R0014,EchoBlock,EVALUATES_ON,Delta,60%,,self,direct,,primary/p0004
+R0015,PlainNet,ACHIEVES,TinyVision-10,86.2%,on TinyVision-10,self,direct,,primary/p0005

@@ -1,0 +1,297 @@
+[
+  {
+    "label": "case: EchoBlock 在 TinyVision-10 上达到多少准确率？",
+    "origin": "case",
+    "result": {
+      "determined": true,
+      "query": {
+        "text": "EchoBlock 在 TinyVision-10 上达到多少准确率？"
+      },
+      "matched_entities": [
+        {
+          "id": "N0002",
+          "name": "TinyVision-10",
+          "type": "dataset"
+        },
+        {
+          "id": "N0001",
+          "name": "EchoBlock",
+          "type": "method"
+        }
+      ],
+      "relation_guess": "ACHIEVES",
+      "aggregate": null,
+      "edges": [
+        {
+          "edge": "R0002",
+          "subject": {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          "relation": "ACHIEVES",
+          "object": {
+            "id": "N0004",
+            "name": "accuracy",
+            "type": "metric"
+          },
+          "value": "88.1%",
+          "condition": "TinyVision-10 clean test split",
+          "attribution": "unknown",
+          "support": "direct",
+          "conflict_group": "CF001",
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "p0001",
+              "quote": "EchoBlock reaches 88.1% accuracy",
+              "verified": true,
+              "section": "Abstract"
+            }
+          ]
+        },
+        {
+          "edge": "R0008",
+          "subject": {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          "relation": "ACHIEVES",
+          "object": {
+            "id": "N0004",
+            "name": "accuracy",
+            "type": "metric"
+          },
+          "value": "71.4%",
+          "condition": "TinyVision-10 with 20% label noise",
+          "attribution": "unknown",
+          "support": "direct",
+          "conflict_group": "CF001",
+          "evidence": [
+            {
+              "source_id": "secondary",
+              "paragraph_id": "p0001",
+              "quote": "EchoBlock reaches only 71.4% accuracy",
+              "verified": true,
+              "section": "Abstract"
+            }
+          ]
+        },
+        {
+          "edge": "R0015",
+          "subject": {
+            "id": "N0003",
+            "name": "PlainNet",
+            "type": "method"
+          },
+          "relation": "ACHIEVES",
+          "object": {
+            "id": "N0002",
+            "name": "TinyVision-10",
+            "type": "dataset"
+          },
+          "value": "86.2%",
+          "condition": "on TinyVision-10",
+          "attribution": "self",
+          "support": "direct",
+          "conflict_group": null,
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "p0005",
+              "quote": "Prior work [3] reported that PlainNet achieves 86.2% on TinyVision-10, which is close to our measurement.",
+              "verified": true,
+              "section": "Results"
+            }
+          ]
+        }
+      ],
+      "subgraph_nodes": [
+        {
+          "id": "N0001",
+          "name": "EchoBlock",
+          "type": "method"
+        },
+        {
+          "id": "N0002",
+          "name": "TinyVision-10",
+          "type": "dataset"
+        },
+        {
+          "id": "N0003",
+          "name": "PlainNet",
+          "type": "method"
+        },
+        {
+          "id": "N0004",
+          "name": "accuracy",
+          "type": "metric"
+        }
+      ],
+      "edge_count": 3
+    }
+  },
+  {
+    "label": "case: EchoBlock 是否优于 PlainNet？",
+    "origin": "case",
+    "result": {
+      "determined": true,
+      "query": {
+        "text": "EchoBlock 是否优于 PlainNet？"
+      },
+      "matched_entities": [
+        {
+          "id": "N0001",
+          "name": "EchoBlock",
+          "type": "method"
+        },
+        {
+          "id": "N0003",
+          "name": "PlainNet",
+          "type": "method"
+        }
+      ],
+      "relation_guess": "OUTPERFORMS",
+      "aggregate": null,
+      "edges": [
+        {
+          "edge": "R0003",
+          "subject": {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          "relation": "OUTPERFORMS",
+          "object": {
+            "id": "N0003",
+            "name": "PlainNet",
+            "type": "method"
+          },
+          "value": "88.1% versus 85.8%",
+          "condition": "TinyVision-10 clean test split",
+          "attribution": "unknown",
+          "support": "indirect",
+          "conflict_group": null,
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "p0004",
+              "quote": "EchoBlock improves accuracy on TinyVision-10, reaching 88.1% versus 85.8% on the clean test split",
+              "verified": true,
+              "section": "Results"
+            }
+          ]
+        }
+      ],
+      "subgraph_nodes": [
+        {
+          "id": "N0001",
+          "name": "EchoBlock",
+          "type": "method"
+        },
+        {
+          "id": "N0003",
+          "name": "PlainNet",
+          "type": "method"
+        }
+      ],
+      "edge_count": 1
+    }
+  },
+  {
+    "label": "case: EchoBlock 使用了哪些技术或组件？",
+    "origin": "case",
+    "result": {
+      "determined": true,
+      "query": {
+        "text": "EchoBlock 使用了哪些技术或组件？"
+      },
+      "matched_entities": [
+        {
+          "id": "N0001",
+          "name": "EchoBlock",
+          "type": "method"
+        }
+      ],
+      "relation_guess": "USES",
+      "aggregate": null,
+      "edges": [
+        {
+          "edge": "R0005",
+          "subject": {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          "relation": "USES",
+          "object": {
+            "id": "N0007",
+            "name": "depthwise convolutions",
+            "type": "method"
+          },
+          "value": "",
+          "condition": "",
+          "attribution": "unknown",
+          "support": "direct",
+          "conflict_group": null,
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "p0003",
+              "quote": "EchoBlock uses depthwise convolutions",
+              "verified": true,
+              "section": "Method"
+            }
+          ]
+        },
+        {
+          "edge": "R0006",
+          "subject": {
+            "id": "N0001",
+            "name": "EchoBlock",
+            "type": "method"
+          },
+          "relation": "USES",
+          "object": {
+            "id": "N0008",
+            "name": "Adam optimizer",
+            "type": "method"
+          },
+          "value": "learning rate 0.001",
+          "condition": "training",
+          "attribution": "unknown",
+          "support": "direct",
+          "conflict_group": null,
+          "evidence": [
+            {
+              "source_id": "primary",
+              "paragraph_id": "p0003",
+              "quote": "Training uses the Adam optimizer with a learning rate of 0.001",
+              "verified": true,
+              "section": "Method"
+            }
+          ]
+        }
+      ],
+      "subgraph_nodes": [
+        {
+          "id": "N0001",
+          "name": "EchoBlock",
+          "type": "method"
+        },
+        {
+          "id": "N0007",
+          "name": "depthwise convolutions",
+          "type": "method"
+        },
+        {
+          "id": "N0008",
+          "name": "Adam optimizer",
+          "type": "method"
+        }
+      ],
+      "edge_count": 2
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+ "case_id": "example-synthetic-kg",
+ "task": "SYNTHETIC EXAMPLE (not an official case). Build an evidence-bound knowledge graph from the two papers and answer the questions with evidence.",
+ "output_contract": {
+  "graph": "图谱",
+  "nodes": "节点",
+  "edges": "边",
+  "queries": "查询",
+  "qa": "质量检查",
+  "uncertainty": "不确定项",
+  "status": "状态"
+ },
+ "questions": [
+  "EchoBlock 在 TinyVision-10 上达到多少准确率？",
+  "EchoBlock 是否优于 PlainNet？",
+  "EchoBlock 使用了哪些技术或组件？"
+ ]
+}

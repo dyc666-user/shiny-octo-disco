@@ -1,0 +1,15 @@
+relation,direction,subject_types,object_types,description,cues
+PROPOSES,subject->object,paper|method|researcher,method|material|task|dataset,提出/引入,propose|introduce|present|develop
+USES,subject->object,paper|method,method|material|dataset|metric,使用,use|employ|adopt|leverage
+EVALUATES_ON,subject->object,paper|method,dataset|task|material,在某对象上评测,evaluate|benchmark|test on
+OUTPERFORMS,subject->object,method|material,method|material,主体优于客体（方向不可反）,outperform|surpass|better than
+IMPROVES,subject->object,method|material,method|metric|material|task,改进某对象,improve|enhance|boost
+COMPARES_WITH,symmetric,method|material|paper,method|material|paper,与…比较（不含优劣结论）,compare|versus|vs
+SUPPORTS,subject->object,paper|conclusion|method,conclusion|method|paper,证据支持,support|confirm|consistent with
+CONTRADICTS,subject->object,paper|conclusion|method,conclusion|method|paper,与…矛盾,contradict|in contrast|inconsistent
+REPORTS,subject->object,paper,conclusion|metric|method|material,论文报告（转述他人时标 reported）,report|show|find|observe
+ACHIEVES,subject->object,method|material|paper,metric|task|conclusion,达到数值/状态,achieve|reach|attain|yield
+BASED_ON,subject->object,method,method|material,基于/扩展自,based on|extend|inspired by
+CAUSES,subject->object,method|material,conclusion|metric,导致,cause|lead to|result in
+MEASURES,subject->object,metric|method|paper,material|method|task,测量/量化,measure|quantify|estimate
+IS_A,subject->object,method|material|dataset|task,method|material|dataset|task|other,类别/定义,is|denote|known as
