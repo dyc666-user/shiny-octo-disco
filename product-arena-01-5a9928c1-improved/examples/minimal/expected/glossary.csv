@@ -1,0 +1,5 @@
+term,zh,notes,count,status
+accuracy,准确率,seed dictionary,2,locked
+translation,翻译,seed dictionary,2,locked
+baseline,基线,seed dictionary,1,locked
+convolution,卷积,seed dictionary,1,locked

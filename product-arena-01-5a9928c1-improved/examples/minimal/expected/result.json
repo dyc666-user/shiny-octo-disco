@@ -1,0 +1,447 @@
+{
+  "case_id": "example-synthetic-echonet",
+  "status": "success",
+  "task": "SYNTHETIC EXAMPLE (not an official case). Translate the paper into Chinese, keep terminology consistent, and return paragraph-aligned bilingual output.",
+  "paper": {
+    "title": "EchoNet: A Small Model for Demonstrating Bilingual Translation",
+    "authors": [],
+    "affiliations": [],
+    "doi": null,
+    "arxiv": null,
+    "venue": null,
+    "pages": 2,
+    "source_file": "paper.pdf"
+  },
+  "document": {
+    "page_count": 2,
+    "sections": [
+      {
+        "id": "S1",
+        "title": "Abstract",
+        "page_start": 1,
+        "page_end": 1,
+        "paragraphs": 0
+      },
+      {
+        "id": "S2",
+        "title": "Introduction",
+        "page_start": 1,
+        "page_end": 1,
+        "paragraphs": 0
+      },
+      {
+        "id": "S3",
+        "title": "Method",
+        "page_start": 1,
+        "page_end": 1,
+        "paragraphs": 0
+      },
+      {
+        "id": "S4",
+        "title": "Results",
+        "page_start": 1,
+        "page_end": 2,
+        "paragraphs": 0
+      },
+      {
+        "id": "S5",
+        "title": "Conclusion",
+        "page_start": 2,
+        "page_end": 2,
+        "paragraphs": 0
+      },
+      {
+        "id": "S6",
+        "title": "References",
+        "page_start": 2,
+        "page_end": 2,
+        "paragraphs": 0
+      }
+    ]
+  },
+  "translation": {
+    "source_lang": "en",
+    "target_lang": "zh",
+    "segments": 7,
+    "translated": 7,
+    "coverage": 1.0,
+    "bilingual_md": "bilingual.md",
+    "docx": {
+      "status": "skipped"
+    },
+    "missing_ids": [],
+    "alignment_coverage": 1.0,
+    "rationale_coverage": 1.0
+  },
+  "segments": [
+    {
+      "id": "S1-P1",
+      "kind": "paragraph",
+      "parent": null,
+      "page": 1,
+      "page_end": 1,
+      "section": "Abstract",
+      "source": "We present EchoNet, a deliberately small model used to demonstrate paragraph-level translation with terminology locking. On the synthetic EchoBench split it reaches 71.2% accuracy, 3.4 points above the baseline. Numbers and citations [12] are protected during translation and restored afterwards.",
+      "translation": "我们提出 EchoNet，一个刻意做小的模型，用于演示带术语锁定的段落级翻译。在合成的 EchoBench 划分上，它达到 71.2% 的准确率，比基线高 3.4 个百分点。数字与引用 [12] 在翻译过程中受到保护，并在译后还原。",
+      "status": "ok",
+      "terms": [
+        "translation→翻译",
+        "accuracy→准确率",
+        "baseline→基线"
+      ],
+      "source_sentences": [
+        {
+          "id": "S1-P1-S1",
+          "text": "We present EchoNet, a deliberately small model used to demonstrate paragraph-level translation with terminology locking."
+        },
+        {
+          "id": "S1-P1-S2",
+          "text": "On the synthetic EchoBench split it reaches 71.2% accuracy, 3.4 points above the baseline."
+        },
+        {
+          "id": "S1-P1-S3",
+          "text": "Numbers and citations [12] are protected during translation and restored afterwards."
+        }
+      ],
+      "sentence_alignment": [
+        {
+          "source_sentence_id": "S1-P1-S1",
+          "zh": "我们提出 EchoNet，一个刻意做小的模型，用于演示带术语锁定的段落级翻译。"
+        },
+        {
+          "source_sentence_id": "S1-P1-S2",
+          "zh": "在合成的 EchoBench 划分上，它达到 71.2% 的准确率，比基线高 3.4 个百分点。"
+        },
+        {
+          "source_sentence_id": "S1-P1-S3",
+          "zh": "数字与引用 [12] 在翻译过程中受到保护，并在译后还原。"
+        }
+      ],
+      "alignment_status": "complete",
+      "translation_basis": "合成示例：保持源句顺序，统一锁定术语，并原样回填数字、引用和图表标记。",
+      "translation_uncertainty": []
+    },
+    {
+      "id": "S2-P1",
+      "kind": "paragraph",
+      "parent": null,
+      "page": 1,
+      "page_end": 1,
+      "section": "Introduction",
+      "source": "Translating a scientific paper is not only a language task: terminology must stay consistent and every statement must remain traceable to its page. This document is synthetic and exists only to show the interface.",
+      "translation": "翻译一篇科学论文不只是语言任务：术语必须保持一致，每条陈述都必须能追溯到其所在页码。本文档为合成材料，仅用于展示接口。",
+      "status": "ok",
+      "terms": [],
+      "source_sentences": [
+        {
+          "id": "S2-P1-S1",
+          "text": "Translating a scientific paper is not only a language task: terminology must stay consistent and every statement must remain traceable to its page."
+        },
+        {
+          "id": "S2-P1-S2",
+          "text": "This document is synthetic and exists only to show the interface."
+        }
+      ],
+      "sentence_alignment": [
+        {
+          "source_sentence_id": "S2-P1-S1",
+          "zh": "翻译一篇科学论文不只是语言任务：术语必须保持一致，每条陈述都必须能追溯到其所在页码。"
+        },
+        {
+          "source_sentence_id": "S2-P1-S2",
+          "zh": "本文档为合成材料，仅用于展示接口。"
+        }
+      ],
+      "alignment_status": "complete",
+      "translation_basis": "合成示例：保持源句顺序，统一锁定术语，并原样回填数字、引用和图表标记。",
+      "translation_uncertainty": []
+    },
+    {
+      "id": "F1-CAP",
+      "kind": "figure_caption",
+      "parent": null,
+      "page": 1,
+      "page_end": 1,
+      "section": "图 1",
+      "source": "The two-block architecture of EchoNet.",
+      "translation": "EchoNet 的两块式架构。",
+      "status": "ok",
+      "terms": [],
+      "source_sentences": [
+        {
+          "id": "F1-CAP-S1",
+          "text": "The two-block architecture of EchoNet."
+        }
+      ],
+      "sentence_alignment": [
+        {
+          "source_sentence_id": "F1-CAP-S1",
+          "zh": "EchoNet 的两块式架构。"
+        }
+      ],
+      "alignment_status": "complete",
+      "translation_basis": "合成示例：保持源句顺序，统一锁定术语，并原样回填数字、引用和图表标记。",
+      "translation_uncertainty": []
+    },
+    {
+      "id": "T1-CAP",
+      "kind": "table_caption",
+      "parent": null,
+      "page": 1,
+      "page_end": 1,
+      "section": "表 Table 1",
+      "source": "Table 1: Synthetic accuracy on EchoBench. Numbers are invented for the example.",
+      "translation": "Table 1：在 EchoBench 上的合成准确率。数值为示例虚构。",
+      "status": "ok",
+      "terms": [
+        "accuracy→准确率"
+      ],
+      "source_sentences": [
+        {
+          "id": "T1-CAP-S1",
+          "text": "Table 1: Synthetic accuracy on EchoBench."
+        },
+        {
+          "id": "T1-CAP-S2",
+          "text": "Numbers are invented for the example."
+        }
+      ],
+      "sentence_alignment": [
+        {
+          "source_sentence_id": "T1-CAP-S1",
+          "zh": "Table 1：在 EchoBench 上的合成准确率。"
+        },
+        {
+          "source_sentence_id": "T1-CAP-S2",
+          "zh": "数值为示例虚构。"
+        }
+      ],
+      "alignment_status": "complete",
+      "translation_basis": "合成示例：保持源句顺序，统一锁定术语，并原样回填数字、引用和图表标记。",
+      "translation_uncertainty": []
+    },
+    {
+      "id": "S5-P1",
+      "kind": "paragraph",
+      "parent": null,
+      "page": 2,
+      "page_end": 2,
+      "section": "Conclusion",
+      "source": "EchoNet is a placeholder and claims nothing beyond the demonstration.",
+      "translation": "EchoNet 只是一个占位模型，除演示之外不作任何主张。",
+      "status": "ok",
+      "terms": [],
+      "source_sentences": [
+        {
+          "id": "S5-P1-S1",
+          "text": "EchoNet is a placeholder and claims nothing beyond the demonstration."
+        }
+      ],
+      "sentence_alignment": [
+        {
+          "source_sentence_id": "S5-P1-S1",
+          "zh": "EchoNet 只是一个占位模型，除演示之外不作任何主张。"
+        }
+      ],
+      "alignment_status": "complete",
+      "translation_basis": "合成示例：保持源句顺序，统一锁定术语，并原样回填数字、引用和图表标记。",
+      "translation_uncertainty": []
+    },
+    {
+      "id": "S3-P1",
+      "kind": "paragraph",
+      "parent": null,
+      "page": 1,
+      "page_end": 1,
+      "section": "Method",
+      "source": "EchoNet stacks two convolution blocks followed by a linear head. Training uses the Adam optimizer with a learning rate of 0.001 for 20 epochs on one GPU.",
+      "translation": "EchoNet 将两个卷积块堆叠后接一个线性头。训练使用 Adam 优化器，学习率为 0.001，训练 20 epochs，在一块 GPU 上完成。",
+      "status": "ok",
+      "terms": [
+        "convolution→卷积"
+      ],
+      "source_sentences": [
+        {
+          "id": "S3-P1-S1",
+          "text": "EchoNet stacks two convolution blocks followed by a linear head."
+        },
+        {
+          "id": "S3-P1-S2",
+          "text": "Training uses the Adam optimizer with a learning rate of 0.001 for 20 epochs on one GPU."
+        }
+      ],
+      "sentence_alignment": [
+        {
+          "source_sentence_id": "S3-P1-S1",
+          "zh": "EchoNet 将两个卷积块堆叠后接一个线性头。"
+        },
+        {
+          "source_sentence_id": "S3-P1-S2",
+          "zh": "训练使用 Adam 优化器，学习率为 0.001，训练 20 epochs，在一块 GPU 上完成。"
+        }
+      ],
+      "alignment_status": "complete",
+      "translation_basis": "合成示例：保持源句顺序，统一锁定术语，并原样回填数字、引用和图表标记。",
+      "translation_uncertainty": []
+    },
+    {
+      "id": "T1-HEAD",
+      "kind": "table_row",
+      "parent": null,
+      "page": 1,
+      "page_end": 1,
+      "section": "表 Table 1 第 1 行",
+      "source": "Model | Accuracy",
+      "translation": "模型 | 准确率",
+      "status": "ok",
+      "terms": [
+        "accuracy→准确率"
+      ],
+      "source_sentences": [
+        {
+          "id": "T1-HEAD-S1",
+          "text": "Model | Accuracy"
+        }
+      ],
+      "sentence_alignment": [
+        {
+          "source_sentence_id": "T1-HEAD-S1",
+          "zh": "模型 | 准确率"
+        }
+      ],
+      "alignment_status": "complete",
+      "translation_basis": "合成示例：保持源句顺序，统一锁定术语，并原样回填数字、引用和图表标记。",
+      "translation_uncertainty": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "accuracy",
+      "zh": "准确率",
+      "notes": "seed dictionary",
+      "count": "2",
+      "status": "locked"
+    },
+    {
+      "term": "translation",
+      "zh": "翻译",
+      "notes": "seed dictionary",
+      "count": "2",
+      "status": "locked"
+    },
+    {
+      "term": "baseline",
+      "zh": "基线",
+      "notes": "seed dictionary",
+      "count": "1",
+      "status": "locked"
+    },
+    {
+      "term": "convolution",
+      "zh": "卷积",
+      "notes": "seed dictionary",
+      "count": "1",
+      "status": "locked"
+    }
+  ],
+  "qa": {
+    "segments": 7,
+    "translated": 7,
+    "coverage": 1.0,
+    "missing_ids": [],
+    "missing_count": 0,
+    "extra_ids": [],
+    "duplicate_ids": [],
+    "placeholder_fail": 0,
+    "number_fail": 0,
+    "citation_fail": 0,
+    "glossary_fail_segments": 0,
+    "glossary_term_occurrences": 6,
+    "glossary_term_missing": 0,
+    "glossary_compliance": 1.0,
+    "aligned_segments": 7,
+    "alignment_coverage": 1.0,
+    "rationale_segments": 7,
+    "rationale_coverage": 1.0,
+    "errors": 0,
+    "warnings": 0,
+    "review": 0,
+    "issues": []
+  },
+  "verification": {
+    "checked": 7,
+    "errors": 0,
+    "warnings": 0,
+    "review": 0,
+    "placeholder_fail": 0,
+    "number_fail": 0,
+    "citation_fail": 0,
+    "alignment_coverage": 1.0,
+    "rationale_coverage": 1.0
+  },
+  "uncertainty": [
+    "DOCX 渲染预览不可用：skipped"
+  ],
+  "sources": [
+    {
+      "file": "paper.pdf",
+      "sha256": "43bc35c12f47a034785e8fc2baa7ed25b0cf359c921813467cdc9c547fc26f15",
+      "pages": 2,
+      "backend": "pdftotext"
+    }
+  ],
+  "change_log": [
+    {
+      "step": "extract",
+      "pages": 2,
+      "sections": 6,
+      "segments": 7,
+      "tables": 1
+    },
+    {
+      "step": "apply",
+      "segments": 7,
+      "translated": 7,
+      "errors": 0,
+      "alignment_coverage": 1.0,
+      "rationale_coverage": 1.0
+    }
+  ],
+  "contract_map": {
+    "fields": {
+      "status": {
+        "from": "status",
+        "how": "exact",
+        "description": "运行状态"
+      },
+      "qa": {
+        "from": "answers",
+        "how": "exact",
+        "description": "核验指标"
+      },
+      "translation": {
+        "from": "translation",
+        "how": "exact",
+        "description": "段落级译文"
+      },
+      "uncertainty": {
+        "from": "uncertainty",
+        "how": "exact",
+        "description": "不确定项"
+      },
+      "glossary": {
+        "from": "glossary",
+        "how": "exact",
+        "description": "术语表"
+      },
+      "segments": {
+        "from": "segments",
+        "how": "exact",
+        "description": "段落对齐"
+      }
+    },
+    "coverage": 1.0,
+    "declared": 6,
+    "filled": 6
+  }
+}
