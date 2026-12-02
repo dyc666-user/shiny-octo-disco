@@ -1,0 +1,19 @@
+{
+  "case_id": "example-synthetic-parse",
+  "task": "SYNTHETIC EXAMPLE (not an official case). Parse the PDF into a structured document with sections, tables, figures, formulas, references, headers/footers and reading order.",
+  "output_contract": {
+    "document": "文档",
+    "sections": "章节",
+    "paragraphs": "段落",
+    "tables": "表格",
+    "formulas": "公式",
+    "figures": "图表",
+    "references": "参考文献",
+    "headers_footers": "页眉页脚",
+    "footnotes": "脚注",
+    "reading_order": "阅读顺序",
+    "verification": "核验",
+    "uncertainty": "不确定项",
+    "status": "状态"
+  }
+}

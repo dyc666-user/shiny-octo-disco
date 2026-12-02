@@ -1,0 +1,97 @@
+{
+  "integrity": {
+    "paragraphs": 9,
+    "not_in_page": 0
+  },
+  "completeness": {
+    "coverage": 1.0,
+    "total_line_chars": 1377,
+    "accounted_line_chars": 1377,
+    "per_page": [
+      {
+        "page": 1,
+        "lines": {
+          "body": 9,
+          "table": 0,
+          "figure": 0,
+          "formula": 0,
+          "reference": 0,
+          "header_footer": 2,
+          "footnote": 1,
+          "front_matter": 3,
+          "heading": 2,
+          "noise": 0,
+          "unaccounted": 0
+        }
+      },
+      {
+        "page": 2,
+        "lines": {
+          "body": 20,
+          "table": 0,
+          "figure": 0,
+          "formula": 0,
+          "reference": 0,
+          "header_footer": 2,
+          "footnote": 0,
+          "front_matter": 0,
+          "heading": 3,
+          "noise": 0,
+          "unaccounted": 0
+        }
+      },
+      {
+        "page": 3,
+        "lines": {
+          "body": 3,
+          "table": 0,
+          "figure": 0,
+          "formula": 0,
+          "reference": 0,
+          "header_footer": 2,
+          "footnote": 0,
+          "front_matter": 0,
+          "heading": 2,
+          "noise": 0,
+          "unaccounted": 0
+        }
+      }
+    ],
+    "unaccounted_samples": []
+  },
+  "reading_order": {
+    "modes": {
+      "default": 2,
+      "columns": 1
+    },
+    "column_pages": [
+      2
+    ],
+    "note": "columns=按左栏再右栏重建阅读顺序；layout/default=poppler 顺序；ocr=文字识别"
+  },
+  "formulas": {
+    "count": 1,
+    "numbered": 1,
+    "numbering_breaks": [],
+    "fidelity_flagged": 0
+  },
+  "references": {
+    "entries": 2,
+    "max_intext_citation": 2,
+    "max_label": 2,
+    "missing_labels": []
+  },
+  "tables": {
+    "count": 1,
+    "rows": 6,
+    "cells": 18,
+    "empty_cells": 7,
+    "low_confidence": 0
+  },
+  "figures": {
+    "count": 1
+  },
+  "errors": 0,
+  "warnings": 0,
+  "issues": []
+}

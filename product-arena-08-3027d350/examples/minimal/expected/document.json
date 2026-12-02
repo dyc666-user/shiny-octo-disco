@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "title": "GridFormer: A Tiny Parser-Friendly Model for Demonstration",
+    "pages": 3,
+    "source_file": "paper.pdf",
+    "sha256": "db1f9811253443bd2addb0d160da5cf9cebcf1ece8f3addd4e00d6eb551d7efa",
+    "backend": "pdftotext",
+    "backend_version": "pdftotext version 26.02.0",
+    "authors": [
+      "A. Example, B. Sample and C. Demo"
+    ],
+    "affiliations": [
+      "Institute of Demonstration, Example University"
+    ],
+    "emails": [],
+    "authors_basis": "first-page heuristic; verify before citing"
+  },
+  "abstract": {
+    "text": "We present GridFormer, a deliberately small model whose document is laid out\nto exercise structural parsing. On the synthetic GridBench split it reaches\n73.5% accuracy, 2.1 points above the baseline. All numbers are invented.",
+    "page": 1,
+    "basis": "section S1 titled 'Abstract'"
+  },
+  "sections": [
+    {
+      "id": "S1",
+      "level": 1,
+      "number": null,
+      "title": "Abstract",
+      "heading_line": 7,
+      "heading_ratio": 1.337,
+      "page_start": 1,
+      "page_end": 1,
+      "chars": 225,
+      "paragraphs": [
+        {
+          "id": "S1-P1",
+          "page": 1,
+          "line": null,
+          "line_end": null,
+          "text": "We present GridFormer, a deliberately small model whose document is laid out to exercise structural parsing. On the synthetic GridBench split it reaches 73.5% accuracy, 2.1 points above the baseline. All numbers are invented.",
+          "chars": 225,
+          "synthetic": true,
+          "section": "S1"
+        }
+      ],
+      "is_references": false,
+      "text": "We present GridFormer, a deliberately small model whose document is laid out\nto exercise structural parsing. On the synthetic GridBench split it reaches\n73.5% accuracy, 2.1 points above the baseline. All numbers are invented."
+    },
+    {
+      "id": "S2",
+      "level": 1,
+      "number": "1",
+      "title": "Introduction",
+      "heading_line": 12,
+      "heading_ratio": 1.337,
+      "page_start": 1,
+      "page_end": 2,
+      "chars": 415,
+      "paragraphs": [
+        {
+          "id": "S2-P1",
+          "page": 1,
+          "line": 13,
+          "line_end": 18,
+          "text": "Parsing a scientific PDF is not only a text task: reading order, table cells and formula numbers must stay traceable to the page. This document is synthetic and exists only to show the interface [1]. The toy scoring rule is score = sum_i w_i * x_i + b (1) where w_i is a learned weight and b a bias term.",
+          "chars": 304,
+          "section": "S2"
+        },
+        {
+          "id": "S2-P2",
+          "page": 1,
+          "line": 20,
+          "line_end": 20,
+          "text": "Synthetic footnote: this line is invented and belongs to the footnote zone.",
+          "chars": 75,
+          "section": "S2"
+        }
+      ],
+      "is_references": false,
+      "text": "Parsing a scientific PDF is not only a text task: reading order, table cells\nand formula numbers must stay traceable to the page. This document is synthetic\nand exists only to show the interface [1].\nThe toy scoring rule is\nscore = sum_i w_i * x_i + b (1)\nwhere w_i is a learned weight and b a bias term.\n\nSynthetic footnote: this line is invented and belongs to the footnote zone.\n\n\nSYNTHETIC EXAMPLE - INTERFACE D"
+    },
+    {
+      "id": "S3",
+      "level": 1,
+      "number": "2",
+      "title": "Method",
+      "heading_line": 3,
+      "heading_ratio": 1.337,
+      "page_start": 2,
+      "page_end": 2,
+      "chars": 150,
+      "paragraphs": [
+        {
+          "id": "S3-P1",
+          "page": 2,
+          "line": null,
+          "line_end": null,
+          "text": "GridFormer stacks two gated blocks followed by a linear head. Training uses the Adam optimizer with a learning rate of 0.002 for 30 epochs on one GPU.",
+          "chars": 150,
+          "synthetic": true,
+          "section": "S3"
+        }
+      ],
+      "is_references": false,
+      "text": "GridFormer stacks two gated blocks\nfollowed by a linear head. Training\nuses the Adam optimizer with a\nlearning rate of 0.002 for 30 epochs\non one GPU."
+    },
+    {
+      "id": "S4",
+      "level": 2,
+      "number": "2.1",
+      "title": "Implementation",
+      "heading_line": 10,
+      "heading_ratio": 1.229,
+      "page_start": 2,
+      "page_end": 2,
+      "chars": 114,
+      "paragraphs": [
+        {
+          "id": "S4-P1",
+          "page": 2,
+          "line": null,
+          "line_end": null,
+          "text": "The block is implemented in 40 lines of pseudocode. We release no real code; the listing itself is the demo.",
+          "chars": 108,
+          "synthetic": true,
+          "section": "S4"
+        }
+      ],
+      "is_references": false,
+      "text": "The block is implemented in 40 lines\nof pseudocode. We release no real\ncode; the listing itself is the demo.\n\nDEMO"
+    },
+    {
+      "id": "S5",
+      "level": 1,
+      "number": "3",
+      "title": "Results",
+      "heading_line": 17,
+      "heading_ratio": 1.337,
+      "page_start": 2,
+      "page_end": 3,
+      "chars": 258,
+      "paragraphs": [
+        {
+          "id": "S5-P1",
+          "page": 2,
+          "line": 18,
+          "line_end": 20,
+          "text": "Table 1: Synthetic accuracy on GridBench (invented numbers). Model",
+          "chars": 66,
+          "section": "S5"
+        },
+        {
+          "id": "S5-P2",
+          "page": 2,
+          "line": 32,
+          "line_end": 35,
+          "text": "Figure 1: The two-block architecture of GridFormer. The improvement is 2.1 points, computed from Table 1 [2].",
+          "chars": 109,
+          "section": "S5"
+        }
+      ],
+      "is_references": false,
+      "text": "Table 1: Synthetic accuracy on\nGridBench (invented numbers).\nModel\n\nAccuracy\n\nBaseline\n\n71.4\n\nGridFormer\n\n73.5\n\nFigure 1: The two-block architecture\nof GridFormer.\nThe improvement is 2.1 points,\ncomputed from Table 1 [2].\n\n\nSYNTHETIC EXAMPLE - INTERFACE DEMO"
+    },
+    {
+      "id": "S6",
+      "level": 1,
+      "number": "4",
+      "title": "Conclusion",
+      "heading_line": 3,
+      "heading_ratio": 1.337,
+      "page_start": 3,
+      "page_end": 3,
+      "chars": 72,
+      "paragraphs": [
+        {
+          "id": "S6-P1",
+          "page": 3,
+          "line": null,
+          "line_end": null,
+          "text": "GridFormer is a placeholder and claims nothing beyond the demonstration.",
+          "chars": 72,
+          "synthetic": true,
+          "section": "S6"
+        }
+      ],
+      "is_references": false,
+      "text": "GridFormer is a placeholder and claims nothing beyond the demonstration."
+    },
+    {
+      "id": "S7",
+      "level": 1,
+      "number": null,
+      "title": "References",
+      "heading_line": 6,
+      "heading_ratio": 1.337,
+      "page_start": 3,
+      "page_end": 3,
+      "chars": 155,
+      "paragraphs": [
+        {
+          "id": "S7-P1",
+          "page": 3,
+          "line": null,
+          "line_end": null,
+          "text": "[1] A. Example. A toy reference for the demonstration. Example Press, 2024. [2] B. Sample. Another invented citation for the interface. Demo Journal, 2023.",
+          "chars": 155,
+          "synthetic": true,
+          "section": "S7"
+        }
+      ],
+      "is_references": true,
+      "text": "[1] A. Example. A toy reference for the demonstration. Example Press, 2024.\n[2] B. Sample. Another invented citation for the interface. Demo Journal, 2023."
+    }
+  ],
+  "paragraphs_index": [
+    {
+      "id": "S1-P1",
+      "page": 1,
+      "line": null,
+      "section": "S1"
+    },
+    {
+      "id": "S2-P1",
+      "page": 1,
+      "line": 13,
+      "section": "S2"
+    },
+    {
+      "id": "S2-P2",
+      "page": 1,
+      "line": 20,
+      "section": "S2"
+    },
+    {
+      "id": "S3-P1",
+      "page": 2,
+      "line": null,
+      "section": "S3"
+    },
+    {
+      "id": "S4-P1",
+      "page": 2,
+      "line": null,
+      "section": "S4"
+    },
+    {
+      "id": "S5-P1",
+      "page": 2,
+      "line": 18,
+      "section": "S5"
+    },
+    {
+      "id": "S5-P2",
+      "page": 2,
+      "line": 32,
+      "section": "S5"
+    },
+    {
+      "id": "S6-P1",
+      "page": 3,
+      "line": null,
+      "section": "S6"
+    },
+    {
+      "id": "S7-P1",
+      "page": 3,
+      "line": null,
+      "section": "S7"
+    }
+  ],
+  "tables": [
+    {
+      "id": "T1",
+      "label": "Table 1",
+      "page": 2,
+      "bbox": {
+        "x": 61.2,
+        "y": 67.5,
+        "x2": 550.8,
+        "y2": 139.9
+      },
+      "caption": "Table 1: Synthetic accuracy on",
+      "n_rows": 6,
+      "n_cols": 3,
+      "cells": [
+        [
+          "followed by a linear head. Training",
+          "",
+          "GridBench (invented numbers)."
+        ],
+        [
+          "uses the Adam optimizer with a",
+          "Model",
+          "Accuracy"
+        ],
+        [
+          "learning rate of 0.002 for 30 epochs",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Baseline",
+          "71.4"
+        ],
+        [
+          "on one GPU.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "GridFormer",
+          "73.5"
+        ]
+      ],
+      "markdown": "| followed by a linear head. Training |  | GridBench (invented numbers). |\n|---|---|---|\n| uses the Adam optimizer with a | Model | Accuracy |\n| learning rate of 0.002 for 30 epochs |  |  |\n|  | Baseline | 71.4 |\n| on one GPU. |  |  |\n|  | GridFormer | 73.5 |",
+      "confidence": "medium-high",
+      "method": "word-box clustering (poppler bbox-layout)",
+      "limits": "merged cells and multi-line headers are approximated; verify against the page image"
+    }
+  ],
+  "figures": [
+    {
+      "id": "F1",
+      "page": 2,
+      "bbox": {
+        "x": 340.0,
+        "y": 167.5,
+        "x2": 483.6,
+        "y2": 175.8
+      },
+      "caption": "Figure 1: The two-block architecture",
+      "kind": "figure_caption"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "E1",
+      "page": 1,
+      "line": 17,
+      "number": "1",
+      "text": "score = sum_i w_i * x_i + b (1)",
+      "bbox": {
+        "x": 72.0,
+        "y": 289.5,
+        "x2": 193.0,
+        "y2": 297.8
+      },
+      "math_chars": 0,
+      "flags": [],
+      "source": "text layer (verbatim)"
+    }
+  ],
+  "references": [
+    {
+      "id": "ref-1",
+      "label": "1",
+      "text": "[1] A. Example. A toy reference for the demonstration. Example Press, 2024.",
+      "page": 3,
+      "index": 1
+    },
+    {
+      "id": "ref-2",
+      "label": "2",
+      "text": "[2] B. Sample. Another invented citation for the interface. Demo Journal, 2023.",
+      "page": 3,
+      "index": 2
+    }
+  ],
+  "headers_footers": {
+    "headers": [
+      {
+        "text": "SYNTHETIC EXAMPLE - INTERFACE DEMO",
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "occurrences": 3,
+        "basis": "repeated on 3/3 pages in top zone"
+      }
+    ],
+    "footers": [],
+    "stamps": [],
+    "page_numbers": [
+      {
+        "page": 1,
+        "text": "1",
+        "y": 745.5,
+        "zone": "bottom"
+      },
+      {
+        "page": 2,
+        "text": "2",
+        "y": 745.5,
+        "zone": "bottom"
+      },
+      {
+        "page": 3,
+        "text": "3",
+        "y": 745.5,
+        "zone": "bottom"
+      }
+    ],
+    "footnotes": [
+      {
+        "page": 1,
+        "text": "Synthetic footnote: this line is invented and belongs to the footnote zone.",
+        "y": 726.3,
+        "kind": "footnote-candidate"
+      }
+    ],
+    "threshold_pages": 3,
+    "median_line_height": 8.3
+  },
+  "footnotes": [
+    {
+      "page": 1,
+      "text": "Synthetic footnote: this line is invented and belongs to the footnote zone.",
+      "y": 726.3,
+      "kind": "footnote-candidate"
+    }
+  ],
+  "reading_order": {
+    "modes": {
+      "default": 2,
+      "columns": 1
+    },
+    "column_pages": [
+      2
+    ],
+    "note": "columns 页按左栏→右栏重建；其余为 poppler 文本层顺序；每段带页码与行号可回查"
+  },
+  "page_map": [
+    {
+      "page": 1,
+      "lines": {
+        "body": 9,
+        "table": 0,
+        "figure": 0,
+        "formula": 0,
+        "reference": 0,
+        "header_footer": 2,
+        "footnote": 1,
+        "front_matter": 3,
+        "heading": 2,
+        "noise": 0,
+        "unaccounted": 0
+      }
+    },
+    {
+      "page": 2,
+      "lines": {
+        "body": 20,
+        "table": 0,
+        "figure": 0,
+        "formula": 0,
+        "reference": 0,
+        "header_footer": 2,
+        "footnote": 0,
+        "front_matter": 0,
+        "heading": 3,
+        "noise": 0,
+        "unaccounted": 0
+      }
+    },
+    {
+      "page": 3,
+      "lines": {
+        "body": 3,
+        "table": 0,
+        "figure": 0,
+        "formula": 0,
+        "reference": 0,
+        "header_footer": 2,
+        "footnote": 0,
+        "front_matter": 0,
+        "heading": 2,
+        "noise": 0,
+        "unaccounted": 0
+      }
+    }
+  ],
+  "rejected_headings": [
+    {
+      "page": 1,
+      "line": 1,
+      "title": "SYNTHETIC EXAMPLE - INTERFACE DEMO",
+      "reason": "line height 7.4 is body size (ratio 0.892); not a heading"
+    },
+    {
+      "page": 1,
+      "line": 4,
+      "title": "Example, B. Sample and C. Demo",
+      "reason": "lettered heading outside appendix/back matter"
+    },
+    {
+      "page": 2,
+      "line": 1,
+      "title": "SYNTHETIC EXAMPLE - INTERFACE D",
+      "reason": "line height 7.4 is body size (ratio 0.892); not a heading"
+    },
+    {
+      "page": 2,
+      "line": 26,
+      "title": "GridFormer",
+      "reason": "number 71.4 is out of range for a section (table value?)"
+    },
+    {
+      "page": 3,
+      "line": 1,
+      "title": "SYNTHETIC EXAMPLE - INTERFACE DEMO",
+      "reason": "line height 7.4 is body size (ratio 0.892); not a heading"
+    }
+  ]
+}
